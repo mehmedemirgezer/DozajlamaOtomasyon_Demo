@@ -1,0 +1,242 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="PageWgt" staticFile="opt/ana sayfa.png" templateFile="template.jmx" staticOptEnable="true" id="Ana Sayfa" dataWndSize="0,70" pageName="Ana Sayfa" pageSize="1280,800" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" width="1280" height="800" v="04.07.00.445"/>
+  <links>
+   <action class="WriteTagAction" actionID="0" TagValue="1" event="onActivate" actionWgt="_TagMgr" attribute="onActivate">
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="HaksanBeyazPlc-Tags-00_Default tag table-GiyotinEkranSayfaNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+    </dataLinks>
+   </action>
+  </links>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="1" L1=""/>
+    <MLText id="2" L1="TARTIMI ONAYLAYIN"/>
+    <MLText id="3" L1="GERÇEK (KG)"/>
+    <MLText id="6" L1="SİLO :"/>
+    <MLText id="40" L1="TANIM :"/>
+    <MLText id="55" L1="POŞET ID DOĞRULA"/>
+    <MLText id="59" L1="LÜTFEN KENDİ KULLANICINIZI GİRİNİZ."/>
+    <MLText id="64" L1="SET (KG) :"/>
+    <MLText id="65" L1="TOL (KG) :"/>
+    <MLText id="67" L1="TARTIM TOLERANS&#xa;DIŞINDA"/>
+   </MLTexts>
+  </object>
+  <object class="GroupSubscribeWgt" id="Ana Sayfa@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+  </object>
+  <object class="ShapeWgt" id="rect11" static="true">
+   <wgtStyle x="166.40" y="191.81" cx="530.29" cy="48.49" stroke="rgb(104,131,139)" width="1096" height="97" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="LabelWgt" id="label4" static="true">
+   <wgtStyle font-family="Roboto" x="205.12" vert-align="middle" y="215.71" wrap-type="wordWrap" font-size="18" min-font-size="8" keypad-type="None" cx="43.68" cy="26.71" max-font-size="64" font-sizepx="24" width="94.25" font-bold="true" wrapping="true" height="56.40" font-color="rgb(0,92,129)"/>
+   <links>
+    <lang class="MLTextLink" textid="40"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="numeric16">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="40" cx="393.39" cy="33.43" decimalDigits="1" x="378.72" numberFormat="0" showThousandSeparator="false" y="204.56" font-sizepx="53" height="76.97" min-font-size="8" width="871.27" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-AktuelSatirData-TANIM" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="ShapeWgt" id="rect5" static="true">
+   <wgtStyle x="396" y="299" cx="205.16" cy="44.63" stroke="rgb(104,131,139)" width="424" height="89.27" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="LabelWgt" id="label2" static="true">
+   <wgtStyle font-family="Roboto" x="414" vert-align="middle" y="309" wrap-type="wordWrap" font-size="18" min-font-size="8" keypad-type="None" cx="83.10" cy="30.27" max-font-size="64" font-sizepx="24" width="179.34" font-bold="true" wrapping="true" height="63.91" font-color="rgb(0,92,129)"/>
+   <links>
+    <lang class="MLTextLink" textid="64"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="numeric1">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" min="-3.40282e+38" timeSpec="local" font-size="40" step="1" cx="96.81" cy="32.52" decimalDigits="3" x="593" numberFormat="1" showThousandSeparator="false" y="304" font-sizepx="53" height="74.85" min-font-size="8" width="213.68" alignment="center" max="3.40282e+38" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="99" value="99" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-AktuelSatirData-SET" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="ShapeWgt" id="rect6" static="true">
+   <wgtStyle x="832" y="299" cx="202.74" cy="45.01" stroke="rgb(104,131,139)" width="419" height="90" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="LabelWgt" id="label3" static="true">
+   <wgtStyle font-family="Roboto" x="844" vert-align="middle" y="314" wrap-type="wordWrap" font-size="18" min-font-size="8" keypad-type="None" cx="95.52" cy="26.33" max-font-size="64" font-sizepx="24" width="206.11" font-bold="true" wrapping="true" height="55.58" font-color="rgb(0,92,129)"/>
+   <links>
+    <lang class="MLTextLink" textid="65"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="numeric2">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" min="-3.40282e+38" timeSpec="local" font-size="40" step="1" cx="87.59" cy="29.10" decimalDigits="3" x="1050" numberFormat="1" showThousandSeparator="false" y="309" font-sizepx="53" height="66.89" min-font-size="8" width="193.22" alignment="center" max="3.40282e+38" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="99" value="99" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-AktuelSatirData-TOL" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="LabelWgt" id="label38">
+   <wgtStyle frameColor="rgb(255,0,0)" font-size="30" wrapping="true" cx="166.69" cy="89.08" x="179" marker="true" y="580" font-sizepx="40" height="187.03" font-color="rgb(255,0,0)" frameFill="rgb(255,255,0)" min-font-size="8" width="358.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_TartimDB-TartimError" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="67"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label9">
+   <wgtStyle font-size="30" wrapping="true" cx="166.69" cy="89.08" x="879" marker="true" y="580" font-sizepx="40" height="187.03" frameFill="rgb(0,255,0)" min-font-size="8" width="358.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-BoolData14" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="2"/>
+   </links>
+  </object>
+  <object class="ShapeWgt" id="rect8" static="true">
+   <wgtStyle x="173" y="299" cx="100.84" cy="44.85" stroke="rgb(104,131,139)" width="208.38" height="89.70" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="LabelWgt" id="label10" static="true">
+   <wgtStyle font-family="Roboto" x="186" vert-align="middle" y="309" wrap-type="wordWrap" font-size="18" min-font-size="8" keypad-type="None" cx="37.64" cy="30.38" max-font-size="64" font-sizepx="24" width="81.24" font-bold="true" wrapping="true" height="64.13" font-color="rgb(0,92,129)"/>
+   <links>
+    <lang class="MLTextLink" textid="6"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="numeric5">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" min="-32768" timeSpec="local" font-size="40" step="1" cx="47.11" cy="32.52" x="262" numberFormat="1" showThousandSeparator="false" y="305" font-sizepx="53" height="74.87" min-font-size="8" width="103.43" alignment="center" max="32767" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="99.0" value="99.0" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-AktuelSatirData-SILO" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="ShapeWgt" id="rect7" static="true">
+   <wgtStyle x="557" y="583" cx="147.32" cy="31.33" stroke="rgb(104,131,139)" width="304.45" height="62.67" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="LabelWgt" id="label8" static="true">
+   <wgtStyle font-size="30" wrapping="true" cx="132.38" cy="23.10" x="566" y="590" font-sizepx="40" font-bold="true" height="48.74" font-color="rgb(0,92,129)" min-font-size="8" width="285.66" alignment="center" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="3"/>
+   </links>
+  </object>
+  <object class="ShapeWgt" id="rect9" static="true">
+   <wgtStyle x="557" y="651" cx="147.32" cy="57.75" stroke="rgb(104,131,139)" width="304.45" height="115.51" fill="rgb(255,255,255)" nodeName="rect"/>
+  </object>
+  <object class="NumericWgt" id="numeric3">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" min="-3.40282e+38" timeSpec="local" font-size="60" step="1" cx="132.88" cy="43.72" decimalDigits="3" x="557.03" numberFormat="1" showThousandSeparator="false" y="660" font-sizepx="80" font-bold="true" height="101" min-font-size="8" width="293.66" alignment="center" max="3.40282e+38" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="99.00" value="99.00" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_TartimDB-AgirlikPV" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" customType="Linear Scale" id="Scale2">
+   <wgtStyle x="219" y="449" mtx="3.56859,0,0,0,5.22053,0,0,0,1" groupStyle="xform-scaling" cx="479.51" cy="60.61" width="268.74" height="23.22" forcePaint="8"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-SetArti200gr" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="max"/>
+   </dataLinks>
+   <links>
+    <attr attrName="min" alias="NeedleWgt.min;ScaleWgt.min;LabelsWgt.min"/>
+    <attr attrName="max" alias="NeedleWgt.max;ScaleWgt.max;LabelsWgt.max"/>
+    <attr attrName="align" alias="LabelsWgt.align;TicksWgt.align;ScaleWgt.align"/>
+    <attr attrName="reverseScale" alias="NeedleWgt.reverseScale;ScaleWgt.reverseScale;LabelsWgt.reverseScale;TicksWgt.startAngle"/>
+    <attr attrName="labelFreq" alias="TicksWgt.labelFreq;LabelsWgt.labelFreq"/>
+   </links>
+   <object class="ScaleWgt" id="Scale2.scale">
+    <wgtStyle form="horizontal" stroke-width="40" reverseScale="false" fill="none" cx="135.19" cy="7.99" x="0.53" y="0" stroke="rgb(0,255,0)" height="12.99" autoAdjust="true" alarmMax="90" endAngle="185" width="268.20" max="100" forcePaint="9" startAngle="-20" size="143" alarmMin="75" Color="rgb(255,125,125)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-SetEksiTolerans" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="alarmMin"/>
+     <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-SetArtiTolerans" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="alarmMax"/>
+    </dataLinks>
+   </object>
+   <object class="TicksWgt" id="Scale2.ticks">
+    <wgtStyle form="horizontal" tickSize2="10" tickFreq="10" stroke-width="0" stroke-linecap="butt" reverseScale="true" cx="133.28" cy="3.98" x="0" y="2.01" minorStroke-width="0" height="15.90" endAngle="200" width="268.74" align="0" max="100" tickSize="5" forcePaint="9" labelFreq="5" frame="1" startAngle="-10"/>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Linear Gauge" id="GauHrz">
+   <wgtStyle x="189" y="504" mtx="4.84826,0,0,0,0.891291,0,0,0,1" groupStyle="xform-scaling" cx="509.07" cy="18.72" width="210" height="42" forcePaint="9"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-SetArti200gr" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="max"/>
+   </dataLinks>
+   <links>
+    <attr attrName="min" alias="NeedleWgt.min;ScaleWgt.min;LabelsWgt.min;TicksWgt.min"/>
+    <attr attrName="max" alias="NeedleWgt.max;ScaleWgt.max;LabelsWgt.max;TicksWgt.max"/>
+    <attr attrName="autoAdjust" alias="TicksWgt.autoAdjust;LabelsWgt.autoAdjust"/>
+    <attr attrName="reverseScale" alias="NeedleWgt.reverseScale;ScaleWgt.reverseScale;LabelsWgt.reverseScale;TicksWgt.startAngle"/>
+    <attr attrName="labelFreq" alias="TicksWgt.labelFreq;LabelsWgt.labelFreq"/>
+   </links>
+   <object class="NeedleWgt" id="GauHrz.ndl">
+    <wgtStyle form="horizontal" cx="7.03" cy="21.76" x="0" y="0.86" toolTipFontName="Roboto" height="42" width="210" max="100" discrete="true" forcePaint="9" toolTipBgColor="rgb(255,255,255)" toolTipTextColor="rgb(0,0,0)" value="35" writeMode="0" acceptClick="true" toolTipFontSize="12" moveStep="1"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="float" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_TartimDB-AgirlikPV" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="value"/>
+    </dataLinks>
+    <object class="ImageWgt" id="GauHrz.ndl.img">
+     <wgtStyle imagePath="images/ne_pointed_horiz.svg" x="0" y="9" stroke-width="3" cx="7" cy="15" stroke="none" width="14" height="31" forcePaint="65"/>
+    </object>
+   </object>
+  </object>
+  <object class="ShapeWgt" id="rect3" static="true">
+   <wgtStyle x="1024.35" y="46.46" cx="114.35" cy="29.50" stroke="rgb(104,131,139)" width="236.30" height="59" fill="rgb(64,224,208)" nodeName="rect"/>
+  </object>
+  <object class="NumericWgt" id="numeric4">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="25" cx="101.21" cy="18.86" x="1032" numberFormat="0" showThousandSeparator="false" y="54.28" font-sizepx="33" height="43" readWrite="true" min-font-size="8" width="223.35" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="9999" value="9999" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-PosetBarcodeID" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide16">
+   <wgtStyle x="1026.85" y="119" cx="116" cy="32.93" width="232" height="65.86"/>
+   <object class="ImageWgt" id="BtnWide16.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-10.94" y="-10.53" visibility="false" cx="126.92" cy="45.58" width="253.82" height="89.56"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide16.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="116.33" cy="33.50" value="0" width="232" height="65.86" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-PosetBarcodeDogrulaButon" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-PosetBarcodeDogrulaButon" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="value"/>
+    </dataLinks>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label11">
+   <wgtStyle font-size="15" wrapping="true" cx="92.85" cy="16.17" x="1044" y="134.85" font-sizepx="20" font-bold="true" height="34.15" min-font-size="8" width="200.35" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="55"/>
+   </links>
+  </object>
+  <object class="GroupWgt" customType="Light" id="LgtSmp2">
+   <wgtStyle x="400.32" y="390.05" cx="309.50" cy="87.74" width="619" height="175.49" blink="true" forcePaint="89"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_AlarmDB-Bit[33]" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <attr attrName="bdrImage" alias="IndicatorWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="LgtSmp2.frmImg1" hmiStyle="hmi-name:chrome; hmi-shape:round; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-119.01" y="-21.94" bdrSize="0.17,0.16,0.13,0.13" visibility="false" bdrEdges="0.15,0.14,0.12,0.12" cx="422" cy="112.14" enableCache="true" width="833.30" height="226.68" forcePaint="8" bdrImageSize="60.00,49.00"/>
+   </object>
+   <object class="IndicatorWgt" id="LgtSmp2.ind1" hmiStyle="hmi-type:light; type:light">
+    <wgtStyle imagePath="images/li_shape_rect.svg" x="0" y="7.32" bdrSize="0.10,0.11,0.08,0.08" cx="309.50" cy="79.40" stroke="none" bkgColor="rgb(160,160,160);rgb(255,0,0)" width="619" height="168.17" forcePaint="73"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_AlarmDB-Bit[33]" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="LabelWgt" id="LgtSmp2.lbl1" static="true" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Roboto" x="0" vert-align="middle" y="0" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="309.50" alignment="center" cy="88.77" max-font-size="64" font-sizepx="13" width="619" height="175.49"/>
+    <links>
+     <lang class="MLTextLink" textid="1"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="LgtSmp2.icoImg1" static="true" hmiStyle="hmi-name:solid; ; hmi-type:icon">
+    <wgtStyle x="190.49" y="54.84" fill-opacity="0.5" cx="112.50" cy="37.35" enableCache="true" width="214.30" height="73.12"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label12">
+   <wgtStyle font-size="20" wrapping="true" cx="261.24" cy="34.55" x="431.52" y="449.99" font-sizepx="27" font-bold="true" height="73" blink="true" min-font-size="8" width="563.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="89" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_AlarmDB-Bit[33]" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="59"/>
+   </links>
+  </object>
+ </object>
+</wgtPage>

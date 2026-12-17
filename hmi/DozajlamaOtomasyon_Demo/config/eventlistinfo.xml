@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<events>
+    <event id="1" name="Alarm1" group="Alarm1" trigger="bitMaskAlarm" description="[106@Alarm]Emniyet Hatası Alarmı"/>
+    <event id="2" name="Alarm2" group="Alarm2" trigger="bitMaskAlarm" description="[107@Alarm]Boşaltma Piston 1 Kapak Açma Alarmı"/>
+    <event id="3" name="Alarm3" group="Alarm3" trigger="bitMaskAlarm" description="[108@Alarm]Boşaltma Piston 1 Kapak Kapama Alarmı"/>
+    <event id="4" name="Alarm4" group="Alarm4" trigger="bitMaskAlarm" description="[111@Alarm]Boşaltma Piston 2 Kapak Açma Alarmı"/>
+    <event id="5" name="Alarm5" group="Alarm5" trigger="bitMaskAlarm" description="[115@Alarm]Boşaltma Piston 2 Kapak Kapama Alarmı"/>
+    <event id="6" name="Alarm6" group="Alarm6" trigger="bitMaskAlarm" description="[123@Alarm]Boşaltma Piston 3 Kapak Açma Alarmı"/>
+    <event id="7" name="Alarm7" group="Alarm7" trigger="bitMaskAlarm" description="[124@Alarm]Boşaltma Piston 3 Kapak Kapama Alarmı"/>
+    <event id="8" name="Alarm8" group="Alarm8" trigger="bitMaskAlarm" description="[125@Alarm]Boşaltma Piston 4 Kapak Açma Alarmı"/>
+    <event id="9" name="Alarm9" group="Alarm9" trigger="bitMaskAlarm" description="[126@Alarm]Boşaltma Piston 4 Kapak Kapama Alarmı"/>
+    <event id="10" name="Alarm10" group="Alarm10" trigger="bitMaskAlarm" description="[127@Alarm]Boşaltma Piston 5 Kapak Açma Alarmı"/>
+    <event id="11" name="Alarm11" group="Alarm11" trigger="bitMaskAlarm" description="[128@Alarm]Boşaltma Piston 5 Kapak Kapama Alarmı"/>
+    <event id="12" name="Alarm12" group="Alarm12" trigger="bitMaskAlarm" description="[129@Alarm]Boşaltma Piston 6 Kapak Açma Alarmı"/>
+    <event id="13" name="Alarm13" group="Alarm13" trigger="bitMaskAlarm" description="[130@Alarm]Boşaltma Piston 6 Kapak Kapama Alarmı"/>
+    <event id="14" name="Alarm14" group="Alarm14" trigger="bitMaskAlarm" description="[131@Alarm]Araba Stoper 1 Kapak Açma Alarmı"/>
+    <event id="15" name="Alarm15" group="Alarm15" trigger="bitMaskAlarm" description="[132@Alarm]Araba Stoper 1 Kapak Kapama Alarmı"/>
+    <event id="16" name="Alarm16" group="Alarm16" trigger="bitMaskAlarm" description="[139@Alarm]Araba Stoper 2 Kapak Açma Alarmı"/>
+    <event id="17" name="Alarm17" group="Alarm17" trigger="bitMaskAlarm" description="[140@Alarm]Araba Stoper 2 Kapak Kapama Alarmı"/>
+    <event id="18" name="Alarm18" group="Alarm18" trigger="bitMaskAlarm" description="[141@Alarm]Araba Stoper 3 Kapak Açma Alarmı"/>
+    <event id="19" name="Alarm19" group="Alarm19" trigger="bitMaskAlarm" description="[142@Alarm]Araba Stoper 3 Kapak Kapama Alarmı"/>
+    <event id="20" name="Alarm20" group="Alarm20" trigger="bitMaskAlarm" description="[143@Alarm]Araba Stoper 4 Kapak Açma Alarmı"/>
+    <event id="21" name="Alarm21" group="Alarm21" trigger="bitMaskAlarm" description="[144@Alarm]Araba Stoper 4 Kapak Kapama Alarmı"/>
+    <event id="22" name="Alarm22" group="Alarm22" trigger="bitMaskAlarm" description="[149@Alarm]Araba Stoper 5 Kapak Açma Alarmı"/>
+    <event id="23" name="Alarm23" group="Alarm23" trigger="bitMaskAlarm" description="[150@Alarm]Araba Stoper 5 Kapak Kapama Alarmı"/>
+    <event id="24" name="Alarm24" group="Alarm24" trigger="bitMaskAlarm" description="[151@Alarm]Araba Stoper 6 Kapak Açma Alarmı"/>
+    <event id="25" name="Alarm25" group="Alarm25" trigger="bitMaskAlarm" description="[152@Alarm]Araba Stoper 6 Kapak Kapama Alarmı"/>
+    <event id="26" name="Alarm26" group="Alarm26" trigger="bitMaskAlarm" description="[153@Alarm]Hatalı Reçete Satırı Alarmı Reçeteyi Kontrol Ediniz"/>
+    <event id="27" name="Alarm27" group="Alarm27" trigger="bitMaskAlarm" description="[156@Alarm]Dolum İstasyon 1 Stoper Açma Alarmı"/>
+    <event id="28" name="Alarm28" group="Alarm28" trigger="bitMaskAlarm" description="[157@Alarm]Dolum İstasyon 1 Stoper Kapama Alarmı"/>
+    <event id="29" name="Alarm29" group="Alarm29" trigger="bitMaskAlarm" description="[158@Alarm]Dolum İstasyon 2 Stoper Açma Alarmı"/>
+    <event id="30" name="Alarm30" group="Alarm30" trigger="bitMaskAlarm" description="[159@Alarm]Dolum İstasyon 2 Stoper Kapama Alarmı"/>
+    <event id="31" name="Alarm31" group="Alarm31" trigger="bitMaskAlarm" description="[160@Alarm]Hatalı Ürün Reçete Yüklenemedi Hatası"/>
+    <event id="32" name="Alarm32" group="Alarm32" trigger="bitMaskAlarm" description="[8@Alarm]Poşet Yazıcı Pistonu Arızası"/>
+    <event id="33" name="Alarm33" group="Alarm33" trigger="bitMaskAlarm" description="[9@Alarm]Tartıma Baslamak İçin Tartım Ağırlıgı Dara Alınız."/>
+    <event id="34" name="Alarm34" group="Alarm34" trigger="bitMaskAlarm" description="[13@Alarm]Kullanıcı Girişi Alarmı"/>
+</events>

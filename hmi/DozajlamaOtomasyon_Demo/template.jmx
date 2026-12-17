@@ -1,0 +1,449 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="TemplatePageWgt" staticOptEnable="true" id="Template" pageType="template" dataWndSize="0,70" scriptFile="template.js" pageName="Template" pageSize="1280,800" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" color="rgb(214,242,243)" width="1280" height="800" v="04.07.00.445"/>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_TemplatePageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="2" L1=""/>
+    <MLText id="0" L1="/"/>
+    <MLText id="1" L1="HARMAN"/>
+    <MLText id="3" L1="REÇETE No"/>
+    <MLText id="4" L1="POŞET&#xa;BİLGİ"/>
+    <MLText id="5" L1="TARTIM&#xa;BAŞLADI"/>
+    <MLText id="6" L1="ÇALIŞMA"/>
+    <MLText id="7" L1="REÇETE"/>
+    <MLText id="8" L1="AKTÜEL"/>
+    <MLText id="9" L1="AYARLAR"/>
+    <MLText id="10" L1="REÇETE ADI"/>
+    <MLText id="12" L1="MANUEL&#xa;AKTİF"/>
+    <MLText id="13" L1="OTOMATİK&#xa;AKTİF"/>
+    <MLText id="14" L1="MANUEL"/>
+    <MLText id="15" L1="POŞET&#xa;DOĞRU"/>
+    <MLText id="16" L1="POŞET&#xa;YANLIŞ"/>
+    <MLText id="19" L1="KEFE&#xa;BİLGİ"/>
+    <MLText id="20" L1="KEFELER&#xa;DOĞRU"/>
+    <MLText id="21" L1="KEFELER&#xa;YANLIŞ"/>
+    <MLText id="43" L1="İŞ EMRİ BİTİRİLİYOR"/>
+   </MLTexts>
+  </object>
+  <object class="ShapeWgt" id="rect4" static="true">
+   <wgtStyle x="-2.08" y="-0.25" cx="72.63" cy="57.44" stroke="rgb(192,255,255)" width="150.12" height="114.88" fill="rgb(175,238,238)" nodeName="rect"/>
+  </object>
+  <object class="ShapeWgt" id="rect1" static="true">
+   <wgtStyle x="148" y="39.48" stroke-width="0" cx="547.75" cy="36.79" width="1132" height="73.57" fill="rgb(30,129,206)" nodeName="rect"/>
+  </object>
+  <object class="ShapeWgt" id="rect2" static="true">
+   <wgtStyle x="148" y="0.04" stroke-width="0" cx="547.74" cy="19.87" width="1132" height="39.73" fill="rgb(34,157,244)" nodeName="rect"/>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide2">
+   <wgtStyle x="154.69" y="46.04" cx="80.98" cy="31.55" width="161.95" height="63.09"/>
+   <object class="ImageWgt" id="BtnWide2.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-7.60" y="-9.70" visibility="false" cx="88.39" cy="41.98" width="176.78" height="82.49"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide2.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="81.02" cy="30.86" value="0" width="161.56" height="60.66" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="JavaScriptAction" f="kullaniciAdiYaz" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     <action class="LoadPageAction" actionID="0" event="onMouseClick" actionWgt="_PageMgr" pageName="ana sayfa.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide2.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="18" wrapping="true" cx="60.75" cy="31.70" x="40.77" y="0" font-sizepx="24" height="63.09" font-color="rgb(255,255,255)" min-font-size="8" width="121.17" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="6"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnWide2.icoImg" hmiStyle="hmi-name:solid; hmi-shape:none; hmi-type:icon">
+    <wgtStyle imagePath="images/ic_di1_129.svg" x="11.54" y="12.61" cx="14.70" cy="16.68" width="28.84" height="31.55" fill="rgb(255,255,255)" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="timedate1">
+   <wgtStyle form="date-time" min="0" timeSpec="local" font-size="18" step="1" cx="140.14" cy="23.03" x="951.31" numberFormat="0" showThousandSeparator="false" y="0.05" font-sizepx="24" font-bold="true" height="46.04" font-color="rgb(255,255,255)" min-font-size="8" width="300" alignment="right" max="4096" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="DD/MM/YYYY - hh:mm:ss" font-family="Roboto" text="-1" value="-1" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="SysPropMgrWgt" sourceType="System" tag="System Time" dataSource="_SysPropMgr" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide3">
+   <wgtStyle x="326.53" y="46.04" cx="80.97" cy="31.54" width="161.94" height="63.09"/>
+   <object class="ImageWgt" id="BtnWide3.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-7.60" y="-9.70" visibility="false" cx="88.39" cy="41.98" width="176.78" height="82.49"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide3.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="81.02" cy="30.86" value="0" width="161.56" height="60.66" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="JavaScriptAction" f="kullaniciAdiYaz" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     <action class="LoadPageAction" actionID="0" event="onMouseClick" actionWgt="_PageMgr" pageName="recete.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide3.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="18" wrapping="true" cx="60.75" cy="31.70" x="40.77" y="0" font-sizepx="24" height="63.09" font-color="rgb(255,255,255)" min-font-size="8" width="121.17" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="7"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnWide3.icoImg" hmiStyle="hmi-name:solid; hmi-shape:none; hmi-type:icon">
+    <wgtStyle imagePath="images/ic_di1_064.svg" x="11.54" y="12.61" cx="14.70" cy="16.68" width="28.84" height="31.55" fill="rgb(255,255,255)" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide4">
+   <wgtStyle x="668.87" y="46.31" cx="80.98" cy="31.55" width="161.95" height="63.09"/>
+   <object class="ImageWgt" id="BtnWide4.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-7.60" y="-9.70" visibility="false" cx="88.39" cy="41.98" width="176.78" height="82.49"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide4.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="81.02" cy="30.86" value="0" width="161.56" height="60.66" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="JavaScriptAction" f="kullaniciAdiYaz" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     <action class="LoadPageAction" actionID="0" event="onMouseClick" actionWgt="_PageMgr" pageName="ayar.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide4.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="18" wrapping="true" cx="60.75" cy="31.70" x="40.77" y="0" font-sizepx="24" height="63.09" font-color="rgb(255,255,255)" min-font-size="8" width="121.17" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="9"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnWide4.icoImg" hmiStyle="hmi-name:solid; hmi-shape:none; hmi-type:icon">
+    <wgtStyle imagePath="images/ic_au1_064.svg" x="11.54" y="12.61" cx="14.70" cy="16.68" width="28.84" height="31.55" fill="rgb(255,255,255)" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="ImageWgt" id="offImg58" static="true">
+   <wgtStyle imagePath="images/ic_di1_058.svg" x="897" y="7.32" cx="12.46" cy="13.16" width="24.92" height="26.28" fill="rgb(255,255,255)"/>
+  </object>
+  <object class="LineWgt" id="line" static="true">
+   <wgtStyle x="1260.61" anchorIdx="1" y="6.61" cx="0" cy="20.36" stroke="rgb(0,92,129)" width="0" height="26.28"/>
+  </object>
+  <object class="LineWgt" id="line6" static="true">
+   <wgtStyle x="878" anchorIdx="1" y="7.32" cx="0" cy="20.36" stroke="rgb(0,92,129)" width="0" height="26.28"/>
+  </object>
+  <object class="ImageWgt" id="cnctImg42" static="true">
+   <wgtStyle imagePath="images/ic_cn1_42.svg" x="165.38" y="6.76" cx="8.39" cy="13.45" width="16.79" height="26.86" fill="rgb(255,255,255)"/>
+  </object>
+  <object class="LineWgt" id="line7" static="true">
+   <wgtStyle x="164.72" anchorIdx="1" y="6.75" cx="0" cy="20.81" stroke="rgb(0,92,129)" width="0" height="26.86"/>
+  </object>
+  <object class="NumericWgt" id="field1">
+   <wgtStyle form="Numeric" min="-32768" timeSpec="local" font-size="18" step="1" cx="88.83" cy="17.74" x="220.88" numberFormat="0" showThousandSeparator="false" y="0.04" font-sizepx="24" font-bold="true" height="39.43" font-color="rgb(255,255,255)" min-font-size="8" width="193.10" max="32767" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="operator" value="operator" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="SysPropMgrWgt" sourceType="System" tag="This Client User-Name" dataSource="_SysPropMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="fieldCikisLocal">
+   <wgtStyle form="Numeric" timeSpec="local" font-size="18" cx="30" cy="17.74" x="440" numberFormat="0" showThousandSeparator="false" y="0.04" font-sizepx="24" font-bold="true" height="39.43" font-color="rgb(34,157,244)" min-font-size="8" width="60" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="0" value="0" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="DenemeCikisYap" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="fieldCikisPlc">
+   <wgtStyle form="Numeric" timeSpec="local" font-size="18" cx="30" cy="17.74" x="510" numberFormat="0" showThousandSeparator="false" y="0.04" font-sizepx="24" font-bold="true" height="39.43" font-color="rgb(34,157,244)" min-font-size="8" width="60" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="0" value="0" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-Ilac1_KullaniciCikisYap" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image8">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-4.26" y="115.34" wgtStaticOpt="dynamic" cx="75.61" cy="42.83" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="16"/>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image13">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-4.26" y="201.02" wgtStaticOpt="dynamic" cx="75.61" cy="42.82" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="16"/>
+  </object>
+  <object class="NumericWgt" id="field2">
+   <wgtStyle form="Numeric" timeSpec="local" font-size="9" cx="68.13" cy="17.73" x="-1.82" numberFormat="0" showThousandSeparator="false" y="149.45" font-sizepx="12" font-bold="true" height="39.41" font-color="rgb(255,255,255)" min-font-size="8" width="148.06" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="9" usingFormat="" font-family="Roboto" text="123456" value="123456" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ReceteDB-AktuelRecete[1]-IsEmriKodu" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="LabelWgt" id="label6">
+   <wgtStyle font-size="15" wrapping="true" cx="70.09" cy="15.59" x="-4.96" y="116.67" font-sizepx="20" font-bold="true" height="32.94" min-font-size="8" width="151.24" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="65" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="10"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label1">
+   <wgtStyle font-size="15" wrapping="true" cx="70.09" cy="15.59" x="-4.96" y="201.02" font-sizepx="20" font-bold="true" height="32.94" min-font-size="8" width="151.24" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="3"/>
+   </links>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image1">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-4.26" y="286.69" wgtStaticOpt="dynamic" cx="75.61" cy="42.82" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="16"/>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image2">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-4.26" y="461" wgtStaticOpt="dynamic" cx="75.61" cy="42.82" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="16"/>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image5">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-4.26" y="629.35" wgtStaticOpt="dynamic" cx="75.61" cy="42.82" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="16"/>
+  </object>
+  <object class="ImageWgt" id="image1" static="true">
+   <wgtStyle imagePath="images/logo.png" x="7.01" y="26.36" cx="67.39" cy="29.87" width="134.81" height="59.77"/>
+  </object>
+  <object class="ImageWgt" id="audImg23" static="true">
+   <wgtStyle imagePath="images/ic_ad1_023.svg" x="45.22" y="730.08" cx="31.53" cy="28.34" width="63.07" height="56.67" fill="rgb(255,0,0)"/>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnStd3">
+   <wgtStyle x="21.85" y="726.88" fill-opacity="0.1" cx="55.36" cy="29.93" width="110.71" height="59.87"/>
+   <links>
+    <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="BtnStd3.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-20.40" y="-11.02" bdrSize="0.17,0.14,0.16,0.16" visibility="false" bdrEdges="0.14,0.13,0.12,0.13" cx="121.63" cy="71.56" width="151.48" height="81.93" fill="rgb(127,127,127)" bdrImageSize="52.00,50.00"/>
+   </object>
+   <object class="ButtonWgt" id="BtnStd3.btn" hmiStyle="hmi-name:shiney; hmi-shape:rect; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rect_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rect_2_rev2.svg" y="0" bdrSize="0.11,0.11,0.08,0.09" cx="92.75" cy="53.76" value="0" width="110.71" height="59.87" fill="none" downFillColor="none" bdrImageSize="38.00,37.00"/>
+    <links>
+     <action class="LoadPageAction" actionID="1" event="onMouseClick" actionWgt="_PageMgr" pageName="aktif alarm.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnStd3.lbl" static="true" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Roboto" x="5.84" vert-align="middle" y="4.72" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="90.29" alignment="center" cy="46.23" max-font-size="64" font-sizepx="13" width="93.23" wrapping="true" height="48.83" font-color="rgb(40,40,40)"/>
+    <links>
+     <lang class="MLTextLink" textid="2"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnStd3.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-shape:rect; hmi-type:icon">
+    <wgtStyle x="23.31" y="15.76" cx="38.93" cy="16.51" width="58.26" height="26.79"/>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide5">
+   <wgtStyle x="498.36" y="46.31" cx="80.98" cy="31.55" width="161.95" height="63.09"/>
+   <object class="ImageWgt" id="BtnWide5.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-7.60" y="-9.70" visibility="false" cx="88.39" cy="41.98" width="176.78" height="82.49"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide5.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="81.02" cy="30.86" value="0" width="161.56" height="60.66" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="JavaScriptAction" f="kullaniciAdiYaz" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     <action class="LoadPageAction" actionID="0" event="onMouseClick" actionWgt="_PageMgr" pageName="aktuelrecete.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide5.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="18" wrapping="true" cx="60.75" cy="31.70" x="40.77" y="0" font-sizepx="24" height="63.09" font-color="rgb(255,255,255)" min-font-size="8" width="121.17" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="8"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnWide5.icoImg" hmiStyle="hmi-name:solid; hmi-shape:none; hmi-type:icon">
+    <wgtStyle imagePath="images/ic_di1_064.svg" x="11.54" y="12.61" cx="14.70" cy="16.68" width="28.84" height="31.55" fill="rgb(255,255,255)" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label2">
+   <wgtStyle font-size="15" wrapping="true" cx="70.09" cy="15.59" x="-2.20" y="296.91" font-sizepx="20" font-bold="true" height="32.94" min-font-size="8" width="151.24" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="field3">
+   <wgtStyle form="Numeric" min="-32768" timeSpec="local" font-size="25" step="1" cx="28.91" cy="16.75" x="2.60" numberFormat="1" showThousandSeparator="false" y="331.59" font-sizepx="33" font-bold="true" height="37.22" font-color="rgb(255,255,255)" min-font-size="8" width="62.82" alignment="center" max="32767" vert-align="top" wrap-type="wordWrap" forcePaint="9" usingFormat="" font-family="Roboto" text="123" value="123" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-MalzmeReceteAktuelHarmanNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="LabelWgt" id="label3">
+   <wgtStyle font-family="Roboto" x="45.91" vert-align="middle" y="328.64" wrap-type="wordWrap" font-size="20" min-font-size="8" keypad-type="None" cx="23.19" alignment="center" cy="18.89" max-font-size="64" font-sizepx="27" width="50.02" wrapping="true" height="39.87" forcePaint="65"/>
+   <links>
+    <lang class="MLTextLink" textid="0"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="field5">
+   <wgtStyle form="Numeric" min="-32768" timeSpec="local" font-size="25" step="1" cx="28.91" cy="17.35" x="76.14" numberFormat="1" showThousandSeparator="false" y="330.11" font-sizepx="33" font-bold="true" height="38.55" font-color="rgb(255,255,255)" min-font-size="8" width="62.82" alignment="center" max="32767" vert-align="top" wrap-type="wordWrap" forcePaint="9" usingFormat="" font-family="Roboto" text="123" value="123" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ReceteDB-AktuelRecete[1]-HarmanSayisi" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide1">
+   <wgtStyle x="838.03" y="46.31" cx="80.98" cy="31.55" width="161.94" height="63.09"/>
+   <object class="ImageWgt" id="BtnWide1.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-7.60" y="-9.70" visibility="false" cx="88.39" cy="41.98" width="176.78" height="82.49"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide1.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="81.02" cy="30.86" value="0" width="161.56" height="60.66" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="JavaScriptAction" f="kullaniciAdiYaz" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     <action class="LoadPageAction" actionID="0" event="onMouseClick" actionWgt="_PageMgr" pageName="manuelsilolar1.jmx" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide1.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="18" wrapping="true" cx="60.75" cy="31.70" x="40.77" y="0" font-sizepx="24" height="63.09" font-color="rgb(255,255,255)" min-font-size="8" width="121.17" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="14"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnWide1.icoImg" hmiStyle="hmi-name:solid; hmi-shape:none; hmi-type:icon">
+    <wgtStyle imagePath="images/palm-_1_.svg" x="11.54" y="12.61" cx="14.70" cy="16.68" width="28.84" height="31.55" fill="rgb(255,255,255)" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnSimple2">
+   <wgtStyle x="-2.90" y="372" cx="75.97" cy="43.85" width="151.94" height="87.71" forcePaint="1"/>
+   <links>
+    <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="BtnSimple2.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-28.14" y="-17.94" bdrSize="0.19,0.18,0.17,0.17" visibility="false" bdrEdges="0.14,0.16,0.14,0.14" cx="104.27" cy="62.04" enableCache="true" width="211.02" height="123.60" bdrImageSize="71.00,58.00"/>
+   </object>
+   <object class="ButtonWgt" id="BtnSimple2.btn" hmiStyle="hmi-name:oldwin; hmi-shape:rect; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\bu_oldwin_rect_1_rev1.svg" x="0" form="standard" pushColor="rgb(128,128,0)" needlePath="images\bu_oldwin_rect_1_rev1.svg" y="0" cx="74.48" cy="42.79" value="0" width="151.94" height="87.71" fill="rgb(255,255,255)" forcePaint="137" downFillColor="rgb(120,120,120)" bdrImageSize="51.00,41.00"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-TartimManOto" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ffff00;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-TartimManOto" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnSimple2.lbl" static="true" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Roboto" x="5.62" vert-align="middle" y="-1.99" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="68.51" alignment="center" cy="42.79" max-font-size="64" font-sizepx="13" width="135.05" wrapping="true" height="83.74"/>
+    <links>
+     <lang class="MLTextLink" textid="2"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnSimple2.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-type:icon">
+    <wgtStyle x="30.95" y="15.95" cx="41.70" cy="25.67" enableCache="true" width="81.59" height="51.83"/>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext1">
+   <wgtStyle min="0" font-size="18" cx="63.69" cy="32.68" x="-1.82" marker="true" y="381" font-sizepx="24" font-bold="true" height="69" font-color="rgb(23,30,40)" min-font-size="8" width="144.96" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-TartimManOto" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="12"/>
+     <textid idx="1" val="13"/>
+    </lang>
+   </links>
+  </object>
+  <object class="GroupSubscribeWgt" id="Template@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+  </object>
+  <object class="ImageWgt" id="GroupWgt1.image3">
+   <wgtStyle imagePath="images/btn_plastic_rectbar_2.svg" x="-3" y="546" wgtStaticOpt="dynamic" cx="75.61" cy="42.82" width="151.24" height="85.67" fill="rgb(30,129,206)" forcePaint="17"/>
+  </object>
+  <object class="LabelWgt" id="label7">
+   <wgtStyle font-size="18" wrapping="true" cx="70.07" cy="40.57" x="-2.20" marker="true" y="546" font-sizepx="24" font-bold="true" height="84.67" frameFill="rgb(0,255,0)" min-font-size="8" width="150.24" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="9" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-TartimBasla" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="5"/>
+   </links>
+  </object>
+  <object class="GroupWgt" customType="Light" id="LgtSmp7">
+   <wgtStyle x="-2" y="633" cx="75.02" cy="42" width="150.04" height="84" forcePaint="1"/>
+   <links>
+    <attr attrName="bdrImage" alias="IndicatorWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="LgtSmp7.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:round; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-28.85" y="-14.61" bdrSize="0.17,0.16,0.13,0.13" visibility="false" bdrEdges="0.15,0.14,0.12,0.12" cx="102.29" cy="56.01" enableCache="true" width="201.98" height="113.22" bdrImageSize="60.00,49.00"/>
+   </object>
+   <object class="IndicatorWgt" id="LgtSmp7.ind" hmiStyle="hmi-type:light; type:light">
+    <wgtStyle imagePath="images/li_shape_rect.svg" x="0" y="0" bdrSize="0.10,0.11,0.08,0.08" cx="75.02" cy="39.66" stroke="none" bkgColor="rgb(160,160,160);rgb(0,255,0);rgb(255,0,0)" width="150.04" height="84" forcePaint="9"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-LotKontrolDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="LabelWgt" id="LgtSmp7.lbl" static="true" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Roboto" x="0" vert-align="middle" y="-3.65" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="75.02" alignment="center" cy="44.34" max-font-size="64" font-sizepx="13" width="150.04" height="87.65"/>
+    <links>
+     <lang class="MLTextLink" textid="2"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="LgtSmp7.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-type:icon">
+    <wgtStyle x="46.17" y="23.74" fill-opacity="0.5" cx="27.27" cy="18.66" enableCache="true" width="51.94" height="36.52"/>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext2">
+   <wgtStyle min="0" font-size="18" cx="66.35" cy="38.85" x="-4.02" marker="true" y="633.99" font-sizepx="24" font-bold="true" height="82.02" font-color="rgb(23,30,40)" min-font-size="8" width="151" alignment="center" max="2" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+     <msg index="2"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-LotKontrolDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="19"/>
+     <textid idx="1" val="20"/>
+     <textid idx="2" val="21"/>
+    </lang>
+   </links>
+  </object>
+  <object class="NumericWgt" id="field4">
+   <wgtStyle form="Numeric" min="-2147483648" timeSpec="local" font-size="16" step="1" cx="68.13" cy="17.73" x="-3.37" numberFormat="0" showThousandSeparator="false" y="235" font-sizepx="21" font-bold="true" height="39.41" font-color="rgb(255,255,255)" min-font-size="8" width="148.06" alignment="center" max="2147483647" vert-align="middle" wrap-type="wordWrap" forcePaint="9" usingFormat="" font-family="Roboto" text="123456" value="123456" keypad-type="Numeric" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="int" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ReceteDB-AktuelRecete[1]-IsEmriNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" customType="Light" id="LgtSmp1">
+   <wgtStyle x="-2.04" y="461.83" cx="75.02" cy="42" width="150.04" height="84" forcePaint="1"/>
+   <links>
+    <attr attrName="bdrImage" alias="IndicatorWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="LgtSmp1.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:round; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-28.85" y="-14.61" bdrSize="0.17,0.16,0.13,0.13" visibility="false" bdrEdges="0.15,0.14,0.12,0.12" cx="102.29" cy="56.01" enableCache="true" width="201.98" height="113.22" bdrImageSize="60.00,49.00"/>
+   </object>
+   <object class="IndicatorWgt" id="LgtSmp1.ind" hmiStyle="hmi-type:light; type:light">
+    <wgtStyle imagePath="images/li_shape_rect.svg" x="0" y="0" bdrSize="0.10,0.11,0.08,0.08" cx="75.02" cy="39.66" stroke="none" bkgColor="rgb(160,160,160);rgb(0,255,0);rgb(255,0,0)" width="150.04" height="84" forcePaint="9"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-PosetBarcodeDogruINT" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="LabelWgt" id="LgtSmp1.lbl" static="true" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Roboto" x="0" vert-align="middle" y="-3.65" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="75.02" alignment="center" cy="44.34" max-font-size="64" font-sizepx="13" width="150.04" height="87.65"/>
+    <links>
+     <lang class="MLTextLink" textid="2"/>
+    </links>
+   </object>
+   <object class="ImageWgt" id="LgtSmp1.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-type:icon">
+    <wgtStyle x="46.17" y="23.74" fill-opacity="0.5" cx="27.27" cy="18.66" enableCache="true" width="51.94" height="36.52"/>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext3">
+   <wgtStyle min="0" font-size="18" cx="66.35" cy="38.85" x="-4.02" marker="true" y="462.82" font-sizepx="24" font-bold="true" height="82.02" font-color="rgb(23,30,40)" min-font-size="8" width="151" alignment="center" max="2" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+     <msg index="2"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_ScadaDB-PosetBarcodeDogruINT" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="4"/>
+     <textid idx="1" val="15"/>
+     <textid idx="2" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label5">
+   <wgtStyle font-size="18" wrapping="true" cx="69.53" cy="41.69" x="-1" marker="true" y="544.84" font-sizepx="24" font-bold="true" height="87" frameFill="rgb(255,0,0)" min-font-size="8" width="149.04" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="9" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Tags-Default tag table-Ilac1_IsEmriBitiriliyorBit" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="43"/>
+   </links>
+  </object>
+ </object>
+</wgtPage>

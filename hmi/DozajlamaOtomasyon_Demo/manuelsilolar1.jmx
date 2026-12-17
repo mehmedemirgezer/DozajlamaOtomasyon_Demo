@@ -1,0 +1,1156 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="PageWgt" staticFile="opt/manuelsilolar1.png" templateFile="template.jmx" staticOptEnable="true" id="ManuelSilolar1" dataWndSize="0,70" pageName="ManuelSilolar1" pageSize="1280,800" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" width="1280" height="800" v="04.07.00.445"/>
+  <links>
+   <action class="WriteTagAction" actionID="0" TagValue="9" event="onActivate" actionWgt="_TagMgr" attribute="onActivate">
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="HaksanSiyahPlc-Tags-00_Default tag table-GiyotinEkranSayfaNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+    </dataLinks>
+   </action>
+  </links>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="1" L1=""/>
+    <MLText id="4" L1="STOPER&#xa;AÇ"/>
+    <MLText id="5" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="6" L1="STOPER&#xa;AÇ"/>
+    <MLText id="7" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="8" L1="STOPER&#xa;AÇ"/>
+    <MLText id="9" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="10" L1="STOPER&#xa;AÇ"/>
+    <MLText id="11" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="12" L1="STOPER&#xa;AÇ"/>
+    <MLText id="13" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="14" L1="STOPER&#xa;AÇ"/>
+    <MLText id="15" L1="KAPAK&#xa;AÇ"/>
+    <MLText id="16" L1="KAPAK&#xa;KAPAT"/>
+    <MLText id="17" L1="STOPER&#xa;KAPAT"/>
+    <MLText id="18" L1="Silo 1"/>
+    <MLText id="20" L1="Silo 2"/>
+    <MLText id="21" L1="Silo 3"/>
+    <MLText id="26" L1="Silo 4"/>
+    <MLText id="27" L1="Silo 5"/>
+    <MLText id="28" L1="Silo 6"/>
+    <MLText id="94" L1="Araba&#xa;Yerinde Yok"/>
+    <MLText id="95" L1="Araba&#xa;Yerinde"/>
+    <MLText id="96" L1="KEFE 6"/>
+    <MLText id="97" L1="KEFE 5"/>
+    <MLText id="98" L1="KEFE 4"/>
+    <MLText id="99" L1="KEFE 3"/>
+    <MLText id="100" L1="KEFE 2"/>
+    <MLText id="101" L1="KEFE 1"/>
+   </MLTexts>
+  </object>
+  <object class="ImageWgt" id="ImageWgt1" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="1086.35" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="ImageWgt" id="ImageWgt3" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="906.84" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="ImageWgt" id="ImageWgt4" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="726.48" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="ImageWgt" id="ImageWgt5" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="546.11" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="ImageWgt" id="ImageWgt7" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="185.37" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="ImageWgt" id="ImageWgt8" static="true">
+   <wgtStyle imagePath="images/rect9692-2-4-6-4-9-3-2-9-8-9-7-1-55-8-7-01.svg" x="365.74" y="446.97" cx="70.98" cy="80.73" width="141.97" height="161.45"/>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide8">
+   <wgtStyle x="930.15" y="617.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide8.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide8.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide9">
+   <wgtStyle x="748.35" y="617.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide9.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide9.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide10">
+   <wgtStyle x="566.54" y="617.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide10.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide10.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide11">
+   <wgtStyle x="384.74" y="617.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide11.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide11.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide12">
+   <wgtStyle x="202.94" y="617.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide12.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide12.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext3">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="943.17" marker="true" y="623.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext4">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="761.36" marker="true" y="623.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext5">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="579.56" marker="true" y="623.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext6">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="397.76" marker="true" y="623.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext7">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="215.96" marker="true" y="623.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt27">
+   <wgtStyle x="1088.08" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt27.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt27.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt27.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt27.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt27.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="numeric16">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="1089.81" numberFormat="0" showThousandSeparator="false" y="401.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[1]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" id="GroupWgt1">
+   <wgtStyle x="906.40" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt1.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt2">
+   <wgtStyle x="724.72" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt2.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt3">
+   <wgtStyle x="543.04" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt3.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt4">
+   <wgtStyle x="361.36" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt4.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt5">
+   <wgtStyle x="179.68" y="401.97" cx="79.30" cy="19.09" width="158.60" height="38.20"/>
+   <object class="ShapeWgt" id="GroupWgt5.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="76.74" cy="19.09" stroke="rgb(0,146,195)" width="158.60" height="38.20" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(65,65,65)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.20" stroke-width="2" cx="79.32" cy="0.50" stroke="rgb(240,240,240)" width="158.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line4" static="true">
+    <wgtStyle x="158.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.49" stroke="rgb(240,240,240)" width="0" height="38.20"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="17.91" stroke="rgb(65,65,65)" width="0" height="38.20"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="numeric1">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="909.69" numberFormat="0" showThousandSeparator="false" y="401.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[2]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric2">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="728.62" numberFormat="0" showThousandSeparator="false" y="401.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[3]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric3">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="546.82" numberFormat="0" showThousandSeparator="false" y="401.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[4]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric4">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="365.01" numberFormat="0" showThousandSeparator="false" y="402.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[5]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric5">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="15" cx="68.56" cy="16.23" decimalDigits="1" x="183.21" numberFormat="0" showThousandSeparator="false" y="402.97" font-sizepx="20" height="36.86" min-font-size="8" width="151.02" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[6]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="LabelWgt" id="label5" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="1135.33" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="18"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label8" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="955.27" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="20"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label9" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="775.19" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="21"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label10" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="595.11" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="26"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label11" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="415.03" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="27"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label12" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="29.69" cy="12.12" x="234.96" marker="true" y="553.96" font-sizepx="20" font-bold="true" height="25.58" font-color="rgb(23,30,40)" min-font-size="8" width="64.08" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="28"/>
+   </links>
+  </object>
+  <object class="GroupSubscribeWgt" id="ManuelSilolar1@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide7">
+   <wgtStyle x="1113.80" y="615.96" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide7.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide7.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext2">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="1126.81" marker="true" y="621.96" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-KefeManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="15"/>
+     <textid idx="1" val="16"/>
+    </lang>
+   </links>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide6">
+   <wgtStyle x="931" y="205.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide6.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide6.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide13">
+   <wgtStyle x="749" y="205.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide13.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide13.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide14">
+   <wgtStyle x="568" y="205.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide14.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide14.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide15">
+   <wgtStyle x="386" y="205.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide15.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide15.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide16">
+   <wgtStyle x="204" y="205.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide16.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide16.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext8">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="944" marker="true" y="211.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn2" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="6"/>
+     <textid idx="1" val="7"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext9">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="762" marker="true" y="211.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn3" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="8"/>
+     <textid idx="1" val="9"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext10">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="581" marker="true" y="211.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn4" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="10"/>
+     <textid idx="1" val="11"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext11">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="399" marker="true" y="211.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn5" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="12"/>
+     <textid idx="1" val="13"/>
+    </lang>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext12">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="217" marker="true" y="211.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn6" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="14"/>
+     <textid idx="1" val="17"/>
+    </lang>
+   </links>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide17">
+   <wgtStyle x="1115" y="202.97" cx="56.29" cy="40.38" width="112.58" height="80.76"/>
+   <object class="ImageWgt" id="BtnWide17.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-5.31" y="-12.91" visibility="false" cx="61.59" cy="55.89" width="123.17" height="109.82"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide17.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="56.45" cy="41.08" value="0" width="112.58" height="80.76" fill="rgb(125,158,192)" forcePaint="136" downFillColor="rgb(125,158,192)"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R/W" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#7d9ec0;#55ff00" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <links>
+     <action class="ToggleBitAction" actionID="1" event="onMouseDown" actionWgt="_TagMgr" attribute="onMousePress" BitIndex="0">
+      <dataLinks>
+       <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+      </dataLinks>
+     </action>
+    </links>
+   </object>
+  </object>
+  <object class="MsgTextWgt" id="msgtext13">
+   <wgtStyle min="0" font-size="15" cx="38.02" cy="31.51" x="1128" marker="true" y="209.97" font-sizepx="20" font-bold="true" height="66.51" font-color="rgb(23,30,40)" min-font-size="8" width="86.54" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_DB-StoperManOffOn1" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="4"/>
+     <textid idx="1" val="5"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label13">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="187.25" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper6-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label14">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="371.83" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper5-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label15">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="554.83" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper4-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label16">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="734.83" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper3-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label17">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="915.83" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper2-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label18">
+   <wgtStyle font-size="18" wrapping="true" cx="65.10" cy="5.14" x="1100.83" marker="true" y="291.97" font-sizepx="24" font-bold="true" height="9.86" frameFill="rgb(255,0,0)" min-font-size="8" width="139.51" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper1-OffPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label19">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="322.53" marker="true" y="205.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper6-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label20">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="507.34" marker="true" y="205.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper5-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label21">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="686.83" marker="true" y="205.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper4-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label22">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="868.83" marker="true" y="204.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper3-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label23">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="1048.83" marker="true" y="205.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper2-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label24">
+   <wgtStyle font-size="18" wrapping="true" cx="4.63" cy="47.33" x="1232.83" marker="true" y="205.97" font-sizepx="24" font-bold="true" height="99" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_GirisStoper1-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label25">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="284.83" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak6-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label26">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="474.24" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak5-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label27">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="656.04" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak4-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label28">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="837.85" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak3-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label29">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="1011.04" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak2-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label30">
+   <wgtStyle font-size="18" wrapping="true" cx="23.76" cy="33.06" x="1191.46" marker="true" y="485.97" font-sizepx="24" font-bold="true" height="74" mtx="0.866025,0.5,0,-0.5,0.866025,0,37.5,0,1" frameFill="rgb(0,255,0)" min-font-size="8" width="9" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-PistonValflerDB-Ilac1_BosaltmaKapak1-OnPosition" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="visibility"/>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label31">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="180.83" marker="true" y="316.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe6AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext14">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="182.83" marker="true" y="323" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe6AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label32">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="361.83" marker="true" y="316.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe5AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext15">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="362.83" marker="true" y="323" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe5AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label33">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="545.14" marker="true" y="317.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe4AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext16">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="547.14" marker="true" y="324" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe4AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label34">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="726.14" marker="true" y="317.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe3AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext17">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="727.14" marker="true" y="323" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe3AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label35">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="907.29" marker="true" y="317.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe2AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext18">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="909.29" marker="true" y="324" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe2AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label36">
+   <wgtStyle font-size="18" wrapping="true" cx="71.67" cy="32.21" x="1088.29" marker="true" y="317.97" font-sizepx="24" font-bold="true" height="67" frameFill="rgb(192,192,192)" min-font-size="8" width="153.70" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe1AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="frameFill">
+     <xForms>
+      <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#ff0000;#55ff00" name="ColorPaletteCustom"/>
+     </xForms>
+    </dataLink>
+   </dataLinks>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="MsgTextWgt" id="msgtext19">
+   <wgtStyle min="0" font-size="20" cx="67.17" cy="25.10" x="1089.29" marker="true" y="323" font-sizepx="27" height="52.98" font-color="rgb(23,30,40)" min-font-size="8" width="152.87" alignment="center" max="1" continous="true" vert-align="middle" wrap-type="wordWrap" forcePaint="9" viewindex="false" font-family="Roboto" text="" value="0" keypad-type="None" max-font-size="64">
+    <msgtxt>
+     <msg index="0"/>
+     <msg index="1"/>
+    </msgtxt>
+   </wgtStyle>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="boolean" sourceType="Tag" tag="Ilac_PLC-Blocks-SensorlerDB-Ilac1_Kefe1AracYerindeSensor-TOut" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+   <links>
+    <lang class="MLMsgLink:messages:">
+     <MLFontFamily L1="Roboto"/>
+     <textid idx="0" val="94"/>
+     <textid idx="1" val="95"/>
+    </lang>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label37" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="2.32" cy="269.78" x="346.66" marker="true" y="161.69" font-sizepx="24" font-bold="true" height="569" frameFill="rgb(0,0,0)" min-font-size="8" width="4" alignment="center" vert-align="middle" wrap-type="wordWrap" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label38" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="2.32" cy="269.78" x="528.66" marker="true" y="161.69" font-sizepx="24" font-bold="true" height="569" frameFill="rgb(0,0,0)" min-font-size="8" width="4" alignment="center" vert-align="middle" wrap-type="wordWrap" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label39" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="2.32" cy="269.78" x="709.66" marker="true" y="161.69" font-sizepx="24" font-bold="true" height="569" frameFill="rgb(0,0,0)" min-font-size="8" width="4" alignment="center" vert-align="middle" wrap-type="wordWrap" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label40" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="2.32" cy="269.78" x="890.66" marker="true" y="161.97" font-sizepx="24" font-bold="true" height="569" frameFill="rgb(0,0,0)" min-font-size="8" width="4" alignment="center" vert-align="middle" wrap-type="wordWrap" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label41" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="2.32" cy="269.78" x="1072.66" marker="true" y="161.97" font-sizepx="24" font-bold="true" height="569" frameFill="rgb(0,0,0)" min-font-size="8" width="4" alignment="center" vert-align="middle" wrap-type="wordWrap" frame="true" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="1"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label42" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="1145.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="101"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label43" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="956.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="100"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label44" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="769.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="99"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label45" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="589.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="98"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label46" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="406.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="97"/>
+   </links>
+  </object>
+  <object class="LabelWgt" id="label47" static="true">
+   <wgtStyle font-size="15" wrapping="true" cx="32.14" cy="18.48" x="227.66" marker="true" y="146.69" font-sizepx="20" font-bold="true" height="39" font-color="rgb(23,30,40)" min-font-size="8" width="69.36" vert-align="top" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="96"/>
+   </links>
+  </object>
+ </object>
+</wgtPage>

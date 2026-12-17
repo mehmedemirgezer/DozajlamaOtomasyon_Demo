@@ -1,0 +1,155 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="KeypadPageWgt" staticOptEnable="false" id="Calendar" pageType="keypad" dataWndSize="0,70" pageName="Calendar" pageSize="480,272" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" loadOnStartup="true" width="480" height="272" forcePaint="1" v="04.07.00.445"/>
+  <dataLinks>
+   <dataLink sourceType="Widget" tag="daySelected" dataSource="CalendarKeypad.keypad_Value" readWrite="R/W" attribute="value"/>
+  </dataLinks>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0" forcePaint="1"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="1" L1="Select day"/>
+    <MLText id="2" L1="Enter"/>
+    <MLText id="3" L1="&lt;"/>
+    <MLText id="4" L1=">"/>
+    <MLText id="5" L1="MON"/>
+    <MLText id="6" L1="SUN"/>
+    <MLText id="7" L1="SAT"/>
+    <MLText id="8" L1="FRI"/>
+    <MLText id="9" L1="THU"/>
+    <MLText id="10" L1="WED"/>
+    <MLText id="11" L1="TUE"/>
+    <MLText id="12" L1="Esc"/>
+   </MLTexts>
+  </object>
+  <object class="GroupSubscribeWgt" id="Calendar@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0" forcePaint="1"/>
+  </object>
+  <object class="GroupWgt" customType="com.hmi.calendarkeypadmodule-:1.2.0" id="CalendarKeypad">
+   <wgtStyle x="0" y="0" cx="240.50" cy="136.50" width="481" height="273"/>
+   <object class="ShapeWgt" id="CalendarKeypad.mainShape">
+    <wgtStyle x="0" y="0" cx="232.74" cy="136.50" width="481" height="273" fill="rgb(234,234,234)" nodeName="rect" forcePaint="1"/>
+   </object>
+   <object class="GroupWgt" customType="Button" id="CalendarKeypad.cancelBtn">
+    <wgtStyle x="348.58" y="230.01" cx="22.52" cy="20.47" width="45.05" height="40.94"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ButtonWgt" id="btnStd1" hmiStyle="type:btn">
+     <wgtStyle type="momentary" releasePath="images\btn_kbdwht_long_1_rev1.svg" x="0" form="standard" needlePath="images\btn_kbdwht_long_2_rev1.svg" y="0" dx="1" cx="18.84" cy="15.01" value="0" width="45.05" height="40.94" fill="none" downFillColor="none"/>
+     <links>
+      <action class="JavaScriptAction" f="this.cancelBtn" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     </links>
+    </object>
+    <object class="LabelWgt" id="label1">
+     <wgtStyle font-family="Roboto" x="13.43" vert-align="middle" y="5.46" wrap-type="wordWrap" font-size="10" min-font-size="8" keypad-type="None" cx="14.29" alignment="center" cy="12.17" max-font-size="64" font-sizepx="13" width="18.22" height="19.11" forcePaint="1"/>
+     <links>
+      <lang class="MLTextLink" textid="12"/>
+     </links>
+    </object>
+   </object>
+   <object class="CalendarWgt" id="CalendarKeypad.keypad_Value">
+    <wgtStyle headerTextColor="rgb(0,0,0)" headerTextStyle="0" x="0" gridColor="rgb(160,160,164)" numbersTextColorThisMonth="rgb(0,0,0)" y="33" numbersTextStyle="0" height="185.44" numbersTextDim="9" numbersTextBold="0" numbersAlignment="2" internalLineWidth="1" dateMax="32535118800000" width="480" calendarType="0" animationType="1" numbersTextColorTodayDate="rgb(255,0,0)" headerTextBold="0" borderWidth="1" forcePaint="8" headerFont="Roboto" selectedFieldColor="rgb(192,192,192)" numbersTextColorOtherMonth="rgb(160,160,164)" font-aa="1" internalLineColor="rgb(40,40,40)" backgroundColor="none" headerTextDim="9" gridWidth="1" borderColor="rgb(0,0,0)" today="1445806800000" dateMin="-10800000">
+     <dayofweektxt>
+      <day index="0"/>
+      <day index="1"/>
+      <day index="2"/>
+      <day index="3"/>
+      <day index="4"/>
+      <day index="5"/>
+      <day index="6"/>
+     </dayofweektxt>
+    </wgtStyle>
+    <dataLinks>
+     <dataLink class="SysPropMgrWgt" tagType="long" sourceType="System" tag="System Time" dataSource="_SysPropMgr" widgetType="Project" readWrite="R" attribute="today"/>
+    </dataLinks>
+    <links>
+     <lang class="MLMsgLink:day:">
+      <MLFontFamily L1="Roboto"/>
+      <textid idx="0" val="5"/>
+      <textid idx="1" val="11"/>
+      <textid idx="2" val="10"/>
+      <textid idx="3" val="9"/>
+      <textid idx="4" val="8"/>
+      <textid idx="5" val="7"/>
+      <textid idx="6" val="6"/>
+     </lang>
+    </links>
+   </object>
+   <object class="GroupWgt" customType="Button" id="CalendarKeypad.rightMonthBtn">
+    <wgtStyle x="199.43" y="230.01" cx="34.04" cy="20.29" width="68.07" height="40.58"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ButtonWgt" id="btnStd2" hmiStyle="type:btn">
+     <wgtStyle type="momentary" releasePath="images\btn_kbdwht_long_1_rev1.svg" x="0" form="standard" needlePath="images\btn_kbdwht_long_2_rev1.svg" y="0" dx="1" cx="28.46" cy="14.88" value="0" width="68.07" height="40.58" fill="none" downFillColor="none"/>
+     <links>
+      <action class="JavaScriptAction" f="this.rightMonthBtn" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     </links>
+    </object>
+    <object class="LabelWgt" id="label2">
+     <wgtStyle font-family="Roboto" x="20.27" vert-align="middle" y="5.41" wrap-type="wordWrap" font-size="14" min-font-size="8" keypad-type="None" cx="21.59" alignment="center" cy="12.07" max-font-size="64" font-sizepx="18" width="27.52" height="18.94" forcePaint="1"/>
+     <links>
+      <lang class="MLTextLink" textid="4"/>
+     </links>
+    </object>
+   </object>
+   <object class="GroupWgt" customType="Button" id="CalendarKeypad.leftMonthBtn">
+    <wgtStyle x="1.98" y="230.01" cx="34.04" cy="20.29" width="68.07" height="40.58"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ButtonWgt" id="btnStd4" hmiStyle="type:btn">
+     <wgtStyle type="momentary" releasePath="images\btn_kbdwht_long_1_rev1.svg" x="0" form="standard" needlePath="images\btn_kbdwht_long_2_rev1.svg" y="0" dx="1" cx="28.46" cy="14.88" value="0" width="68.07" height="40.58" fill="none" downFillColor="none"/>
+     <links>
+      <action class="JavaScriptAction" f="this.leftMonthBtn" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     </links>
+    </object>
+    <object class="LabelWgt" id="label3">
+     <wgtStyle font-family="Roboto" x="20.27" vert-align="middle" y="5.41" wrap-type="wordWrap" font-size="14" min-font-size="8" keypad-type="None" cx="21.59" alignment="center" cy="12.07" max-font-size="64" font-sizepx="18" width="27.52" height="18.94" forcePaint="1"/>
+     <links>
+      <lang class="MLTextLink" textid="3"/>
+     </links>
+    </object>
+   </object>
+   <object class="NumericWgt" id="CalendarKeypad.dateShownField">
+    <wgtStyle form="date-time" min="0" timeSpec="local" font-size="16" step="1" cx="105.50" cy="18.77" x="76.22" numberFormat="0" showThousandSeparator="false" y="235.54" font-sizepx="21" height="24.96" min-font-size="8" width="116.73" alignment="center" max="4096" vert-align="top" wrap-type="wordWrap" usingFormat="MM/YYYY" font-family="Roboto" text="0" value="0" keypad-type="None" max-font-size="64"/>
+    <dataLinks>
+     <dataLink sourceType="Widget" tag="dateShown" dataSource="CalendarKeypad.keypad_Value" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="GroupWgt" customType="Button" id="CalendarKeypad.okBtn">
+    <wgtStyle x="403.71" y="230.06" cx="36.73" cy="20.47" width="73.46" height="40.94"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ButtonWgt" id="btnStd3" hmiStyle="type:btn">
+     <wgtStyle type="momentary" releasePath="images\btn_kbdwht_long_1_rev1.svg" x="0" form="standard" needlePath="images\btn_kbdwht_long_2_rev1.svg" y="0" dx="1" cx="30.71" cy="15.01" value="0" width="73.46" height="40.94" fill="none" downFillColor="none"/>
+     <links>
+      <action class="JavaScriptAction" f="this.okBtn" actionID="1" event="onMouseClick" actionWgt="_WgtMgr" attribute="onMouseClick"/>
+     </links>
+    </object>
+    <object class="LabelWgt" id="label4">
+     <wgtStyle font-family="Roboto" x="21.89" vert-align="middle" y="5.46" wrap-type="wordWrap" font-size="10" min-font-size="8" keypad-type="None" cx="23.30" alignment="center" cy="12.17" max-font-size="64" font-sizepx="13" width="29.69" height="19.11" forcePaint="1"/>
+     <links>
+      <lang class="MLTextLink" textid="2"/>
+     </links>
+    </object>
+   </object>
+   <object class="ImageWgt" id="CalendarKeypad.icon">
+    <wgtStyle imagePath="images/ic_cn2_03.svg" x="0" y="0" wgtStaticOpt="dynamic" cx="15.47" cy="15.72" width="32" height="32" fill="rgb(23,30,40)" forcePaint="1"/>
+   </object>
+   <object class="ShapeWgt" id="CalendarKeypad.titleShape">
+    <wgtStyle x="32" y="0" cx="217.26" cy="16" width="449" height="32" fill="rgb(220,220,220)" nodeName="rect" forcePaint="1"/>
+   </object>
+   <object class="LabelWgt" id="CalendarKeypad.label">
+    <wgtStyle font-size="14" wrapping="true" cx="677.27" cy="34.11" x="36.41" marker="true" y="3.95" font-sizepx="18" height="22" font-color="rgb(23,30,40)" min-font-size="8" width="400" vert-align="top" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="1"/>
+    </links>
+   </object>
+  </object>
+ </object>
+</wgtPage>

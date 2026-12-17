@@ -1,0 +1,137 @@
+// ============================================================================
+//  FB_DozajKalem - Tek bir reçete kalemini tartarak dozajlar
+//
+//  Çalışma:
+//    1. Başlangıçta terazideki mevcut ağırlık "dara" olarak alınır.
+//    2. Hızlı besleme ile hedefe (YavasEsikKg) kalana kadar doldurulur.
+//    3. Yavaş besleme ile (hedef - OnKesmeKg) değerine kadar doldurulur.
+//    4. Besleme kesilir, terazinin oturması beklenir.
+//    5. Net miktar tolerans içinde mi kontrol edilir.
+// ============================================================================
+
+FUNCTION_BLOCK "FB_DozajKalem"
+TITLE = 'Tek kalem dozajlama (hızlı / yavaş besleme)'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT
+      Basla : Bool;             // Yükselen kenarda başlar
+      Iptal : Bool;
+      HedefKg : Real;
+      ToleransKg : Real;
+      TeraziKg : Real;          // Terazinin anlık brüt değeri
+      Param : "typeDozajParam";
+   END_VAR
+
+   VAR_OUTPUT
+      HizliBesleme : Bool;
+      YavasBesleme : Bool;
+      Mesgul : Bool;
+      Bitti : Bool;             // Kalem tamamlandı (tolerans içinde)
+      ToleransDisi : Bool;      // Kalem bitti ama tolerans dışında
+      ZamanAsimi : Bool;
+      NetKg : Real;             // Bu kalemde alınan net miktar
+      Adim : Int;
+   END_VAR
+
+   VAR
+      rtBasla : R_TRIG;
+      tonSakinlesme : TON_TIME;
+      tonMax : TON_TIME;
+      daraKg : Real;
+   END_VAR
+
+   VAR CONSTANT
+      ADIM_BEKLE : Int := 0;
+      ADIM_DARA : Int := 10;
+      ADIM_HIZLI : Int := 20;
+      ADIM_YAVAS : Int := 30;
+      ADIM_SAKINLESME : Int := 40;
+      ADIM_KONTROL : Int := 50;
+      ADIM_BITTI : Int := 60;
+      ADIM_HATA : Int := 90;
+   END_VAR
+
+BEGIN
+   #rtBasla(CLK := #Basla);
+
+   IF #Iptal THEN
+      #Adim := #ADIM_BEKLE;
+   END_IF;
+
+   // Net miktar her çevrimde hesaplanır
+   IF #Adim > #ADIM_DARA THEN
+      #NetKg := #TeraziKg - #daraKg;
+   END_IF;
+
+   CASE #Adim OF
+      #ADIM_BEKLE:
+         IF #rtBasla.Q AND NOT #Iptal THEN
+            #Bitti := FALSE;
+            #ToleransDisi := FALSE;
+            #ZamanAsimi := FALSE;
+            #NetKg := 0.0;
+            #Adim := #ADIM_DARA;
+         END_IF;
+
+      #ADIM_DARA:
+         #daraKg := #TeraziKg;
+         IF #HedefKg > #Param.YavasEsikKg THEN
+            #Adim := #ADIM_HIZLI;
+         ELSE
+            #Adim := #ADIM_YAVAS;   // Küçük miktarlar doğrudan yavaş beslenir
+         END_IF;
+
+      #ADIM_HIZLI:
+         IF #NetKg >= (#HedefKg - #Param.YavasEsikKg) THEN
+            #Adim := #ADIM_YAVAS;
+         END_IF;
+
+      #ADIM_YAVAS:
+         IF #NetKg >= (#HedefKg - #Param.OnKesmeKg) THEN
+            #Adim := #ADIM_SAKINLESME;
+         END_IF;
+
+      #ADIM_SAKINLESME:
+         IF #tonSakinlesme.Q THEN
+            #Adim := #ADIM_KONTROL;
+         END_IF;
+
+      #ADIM_KONTROL:
+         IF ABS(#NetKg - #HedefKg) <= #ToleransKg THEN
+            #Bitti := TRUE;
+         ELSE
+            #ToleransDisi := TRUE;
+         END_IF;
+         #Adim := #ADIM_BITTI;
+
+      #ADIM_BITTI:
+         // Başla sinyali düşünce bir sonraki kalem için hazırlan
+         IF NOT #Basla THEN
+            #Adim := #ADIM_BEKLE;
+         END_IF;
+
+      #ADIM_HATA:
+         IF NOT #Basla THEN
+            #Adim := #ADIM_BEKLE;
+         END_IF;
+
+      ELSE
+         #Adim := #ADIM_BEKLE;
+   END_CASE;
+
+   // --- Zamanlayıcılar --------------------------------------------------------
+   #tonSakinlesme(IN := #Adim = #ADIM_SAKINLESME,
+                  PT := #Param.SakinlesmeSure);
+
+   #tonMax(IN := (#Adim = #ADIM_HIZLI) OR (#Adim = #ADIM_YAVAS),
+           PT := #Param.MaxDozajSure);
+   IF #tonMax.Q THEN
+      #ZamanAsimi := TRUE;
+      #Adim := #ADIM_HATA;
+   END_IF;
+
+   // --- Çıkışlar --------------------------------------------------------------
+   #HizliBesleme := #Adim = #ADIM_HIZLI;
+   #YavasBesleme := (#Adim = #ADIM_HIZLI) OR (#Adim = #ADIM_YAVAS);  // Hızlıda iki kademe birlikte açık
+   #Mesgul := (#Adim > #ADIM_BEKLE) AND (#Adim < #ADIM_BITTI);
+END_FUNCTION_BLOCK

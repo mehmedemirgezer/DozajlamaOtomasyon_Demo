@@ -1,0 +1,22 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="PageWgt" staticFile="opt/makineayar.png" templateFile="template.jmx" staticOptEnable="true" id="MakineAyar" dataWndSize="0,70" pageName="MakineAyar" pageSize="1280,800" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" width="1280" height="800" v="04.07.00.445"/>
+  <links>
+   <action class="WriteTagAction" actionID="0" TagValue="5" event="onActivate" actionWgt="_TagMgr" attribute="onActivate">
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="HaksanBeyazPlc-Tags-00_Default tag table-GiyotinEkranSayfaNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+    </dataLinks>
+   </action>
+  </links>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts/>
+  </object>
+  <object class="GroupSubscribeWgt" id="MakineAyar@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+  </object>
+ </object>
+</wgtPage>

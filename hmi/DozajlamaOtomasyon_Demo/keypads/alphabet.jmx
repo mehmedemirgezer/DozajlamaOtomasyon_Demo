@@ -1,0 +1,204 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="KeypadPageWgt" staticOptEnable="false" id="Alphabet" pageType="keypad" dataWndSize="0,70" pageName="Alphabet" pageSize="900,500" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" mtx="1,0,0,0,1,0,0,0,1" fitToSize="1" ver="040700445" loadOnStartup="true" caps-present="true" cx="-1.45" cy="-2.08" width="900" height="500" v="04.07.00.445"/>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts/>
+  </object>
+  <object class="ImageWgt" id="keypad_Icon">
+   <wgtStyle imagePath="images/ic_cn2_03.svg" x="3.91" y="4" wgtStaticOpt="dynamic" cx="29.13" cy="33.36" width="59.61" height="66.71" fill="rgb(23,30,40)" forcePaint="1"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt17" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="30" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="602.95" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="29"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt1" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="31" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="66.43" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="21"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt2" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="32" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="126.04" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="40"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt3" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x33" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0xa3" cx="30.58" cy="41.69" x="185.65" y="78.87" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x33" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x23"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt4" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="34" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="245.27" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="24"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt5" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="35" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="304.88" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="25"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt6" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="36" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="364.50" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="5E"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt7" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="37" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="424.11" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="26"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt8" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="38" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="483.72" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="2A"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt9" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="39" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="543.34" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="28"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt11" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="2D" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="662.57" y="78.87" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="5F"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt26" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="71" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="92.60" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="51"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt18" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="77" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="152.21" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="57"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt13" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="65" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="211.83" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="45"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt27" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="72" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="271.44" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="52"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt15" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="74" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="331.05" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="54"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt20" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="79" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="390.67" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="59"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt16" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="75" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="450.28" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="55"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt14" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="69" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="509.89" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="49"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt23" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6F" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="569.51" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4F"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt24" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="70" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="630.57" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="50"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt29" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="61" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="127.50" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="41"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt30" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="73" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="187.11" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="53"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt31" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="64" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="245.27" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="44"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt32" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="66" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="303.42" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="46"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt33" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="67" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="361.59" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="47"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt34" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="68" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="419.75" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="48"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt35" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6A" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="477.91" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4A"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt36" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6B" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="536.07" y="245.71" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4B"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt42" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="7A" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="146.40" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="5A"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt43" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="78" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="206.01" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="58"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt44" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="63" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="265.63" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="43"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt45" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="62" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="384.85" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="42"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt46" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6E" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="444.47" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4E"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt47" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6D" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="504.08" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4D"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt48" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="76" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="32.04" cy="41.69" x="325.24" y="329.15" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="63.98" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="56"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt21" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000003" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000003" cx="58.25" cy="41.69" x="781.78" y="78.87" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000003" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_wide_1_rev1.svg" min-font-size="8" width="116.32" vert-align="top" wrap-type="wordWrap" image-color="rgb(0,147,0)" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_wide_2_rev1.svg" shiftkey="0x01000003"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt10" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000000" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000000" cx="33.50" cy="41.69" x="2.46" y="78.87" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000000" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="68.33" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000000"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt41" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000005" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000005" cx="64.08" cy="41.69" x="770.16" y="245.71" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000005" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_wide_1_rev1.svg" min-font-size="8" width="127.95" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_wide_2_rev1.svg" shiftkey="0x01000005"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt52" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000020" font-size="15" type="maintained" fill="rgb(246,246,246)" altgrshiftkey="0x01000020" cx="78.64" cy="41.69" x="742.54" y="329.15" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000020" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_wide_1_rev1.svg" min-font-size="8" width="157.04" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_wide_2_rev1.svg" shiftkey="0x01000020"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt53" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000020" font-size="15" type="maintained" fill="rgb(246,246,246)" altgrshiftkey="0x01000020" cx="77.19" cy="41.69" x="1" y="329.15" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000020" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_wide_1_rev1.svg" min-font-size="8" width="155.58" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_wide_2_rev1.svg" shiftkey="0x01000020"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt57" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x40" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x40" cx="43.69" cy="41.69" x="174.03" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x40" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="88.69" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x40"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt60" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000021" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000021" cx="46.60" cy="41.69" x="2.46" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000021" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="94.50" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000021"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt61" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000023" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000023" cx="43.69" cy="41.69" x="91.15" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000023" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="88.69" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000023"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt62" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000021" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000021" cx="46.60" cy="41.69" x="806.50" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000021" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="94.50" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000021"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt40" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000024" font-size="15" type="maintained" fill="rgb(246,246,246)" altgrshiftkey="0x01000024" cx="64.08" cy="41.69" x="2.46" y="245.71" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000024" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_wide_1_rev1.svg" min-font-size="8" width="129.41" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_wide_2_rev1.svg" shiftkey="0x01000024"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt25" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000007" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000007" cx="46.60" cy="41.69" x="806.50" y="162.29" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000007" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="94.50" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000007"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt63" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000001" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000001" cx="46.60" cy="41.69" x="2.46" y="162.29" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01000001" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="94.50" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000001"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt28" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x20" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x20" cx="145.63" cy="41.69" x="257.31" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x20" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_long_1_rev1.svg" min-font-size="8" width="292.72" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_long_2_rev1.svg" shiftkey="0x20"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt12" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x2B" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0xec" cx="30.58" cy="41.69" x="722.18" y="78.87" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x2b" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x2B"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt19" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x5B" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0xe9" cx="30.58" cy="41.69" x="688.74" y="162.29" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0xe8" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x5B"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt22" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x5D" font-size="15" type="momentary" fill="rgb(246,246,246)" cx="30.58" cy="41.69" x="748.35" y="162.29" font-sizepx="20" font-bold="true" height="85.56" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x5D"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt37" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="6C" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0xf2" cx="30.58" cy="41.69" x="594.22" y="245.71" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0xc7" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="4C"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt39" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x3B" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0xba" cx="30.58" cy="41.69" x="652.39" y="245.71" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0xe0" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt38" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x3A" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x0a7" cx="30.58" cy="41.69" x="712" y="245.71" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0xf9" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt58" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x2C" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x2c" cx="30.58" cy="41.69" x="565.14" y="329.15" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x2c" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt49" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x2E" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x2e" cx="30.58" cy="41.69" x="624.76" y="329.15" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x2e" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt50" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x2f" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x2f" cx="30.58" cy="41.69" x="684.37" y="329.15" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x2f" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x2f"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt51" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01001103" font-size="15" type="maintained" fill="rgb(246,246,246)" altgrshiftkey="0x01001103" cx="43.69" cy="41.69" x="544.80" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x01001103" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="88.69" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01001103"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt56" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000012" font-size="12" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000012" cx="30.58" cy="41.69" x="629.12" y="410.44" keyImage="images/ic_pl2_114.svg" height="85.56" altgrkey="0x01000012" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" image-color="rgb(23,30,40)" font-family="Roboto" value="0" showImage="1" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000012"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt55" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x01000014" font-size="12" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x01000014" cx="30.58" cy="41.69" x="688.74" y="410.44" keyImage="images/ic_pl2_115.svg" height="85.56" altgrkey="0x01000014" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" image-color="rgb(23,30,40)" font-family="Roboto" value="0" showImage="1" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x01000014"/>
+  </object>
+  <object class="KeyButtonWgt" id="KeyButtonWgt54" hmiStyle="type:btn">
+   <wgtStyle form="standard" key="0x3f" font-size="15" type="momentary" fill="rgb(246,246,246)" altgrshiftkey="0x3f" cx="30.58" cy="41.69" x="748.35" y="410.44" font-sizepx="20" font-bold="true" height="85.56" altgrkey="0x3f" font-color="rgb(23,30,40)" releasePath="images/btn_kbdwht_std_1_rev1.svg" min-font-size="8" width="62.52" vert-align="top" wrap-type="wordWrap" font-family="Roboto" value="0" max-font-size="64" needlePath="images/btn_kbdwht_std_2_rev1.svg" shiftkey="0x3f"/>
+  </object>
+  <object class="KeypadEditBoxWgt" id="keypad_Value">
+   <wgtStyle font-size="12" cx="415.06" cy="33.36" x="64.98" y="4.47" height="66.31" font-color="rgb(40,40,40)" readWrite="true" min-font-size="8" width="830.23" alignment="right" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" text="Value" keypad-type="None" max-font-size="64" Color="rgb(192,192,192)"/>
+  </object>
+ </object>
+</wgtPage>

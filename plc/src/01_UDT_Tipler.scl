@@ -1,0 +1,39 @@
+// ============================================================================
+//  Otomatik Tartım ve Dozajlama Sistemi - DEMO
+//  Veri tipleri (PLC data types / UDT)
+//  Hedef: Siemens S7-1500 / S7-1200 (TIA Portal V18)
+// ============================================================================
+
+TYPE "typeReceteKalem"
+TITLE = 'Reçete kalemi: hangi siloldan ne kadar alınacak'
+VERSION : 0.1
+   STRUCT
+      SiloNo : Int;          // 1..6, 0 = boş kalem
+      HedefKg : Real;        // Hedef miktar [kg]
+      ToleransKg : Real;     // İzin verilen sapma (+/-) [kg]
+   END_STRUCT;
+END_TYPE
+
+TYPE "typeRecete"
+TITLE = 'Reçete'
+VERSION : 0.1
+   STRUCT
+      Ad : String[30];
+      KalemSayisi : Int;                         // Kullanılan kalem sayısı (1..6)
+      Kalemler : Array[1..6] of "typeReceteKalem";
+      HarmanSayisi : Int;                        // Kaç harman (batch) üretilecek
+   END_STRUCT;
+END_TYPE
+
+TYPE "typeDozajParam"
+TITLE = 'Dozajlama parametreleri'
+VERSION : 0.1
+   STRUCT
+      YavasEsikKg : Real := 5.0;        // Hedefe bu kadar kala yavaş beslemeye geç
+      OnKesmeKg : Real := 0.3;          // Havadaki malzeme payı (preact)
+      SakinlesmeSure : Time := T#2S;    // Kesimden sonra terazinin oturma süresi
+      MaxDozajSure : Time := T#120S;    // Bir kalem için en uzun süre
+      BosEsikKg : Real := 0.5;          // Bu değerin altı "terazi boş" kabul edilir
+      BosaltmaSure : Time := T#5S;      // Boş göründükten sonra kapağı açık tutma süresi
+   END_STRUCT;
+END_TYPE

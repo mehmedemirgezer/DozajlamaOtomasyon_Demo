@@ -1,0 +1,603 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="DialogWgt" staticFile="opt/kefelerkontrol.png" dynPosition="false" titlebar="true" singleInstance="true" staticOptEnable="true" titleName="" px="0" id="KefelerKontrol" py="0" dataWndSize="0,70" pageType="modal" blur-background="false" pageName="KefelerKontrol" pageSize="700,500" blur-radius="5" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" color="rgb(175,238,238)" width="700" height="500" v="04.07.00.445"/>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="18" L1="KAPAT"/>
+    <MLText id="72" L1="KEFELER ÜRÜN KONTROL"/>
+    <MLText id="73" L1="2"/>
+    <MLText id="74" L1="3"/>
+    <MLText id="75" L1="4"/>
+    <MLText id="77" L1="5"/>
+    <MLText id="79" L1="6"/>
+    <MLText id="103" L1="1"/>
+    <MLText id="118" L1="SİLO"/>
+    <MLText id="119" L1="SET ÜRÜN"/>
+    <MLText id="120" L1="AKTÜEL ÜRÜN"/>
+   </MLTexts>
+  </object>
+  <object class="ShapeWgt" id="rect2" static="true">
+   <wgtStyle x="0" y="10" stroke-width="0" cx="339.20" cy="27.01" width="701" height="54" fill="rgb(30,129,206)" nodeName="rect"/>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnWide3">
+   <wgtStyle x="557.70" y="10" cx="71" cy="26.50" width="142" height="53"/>
+   <object class="ImageWgt" id="BtnWide3.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rrectbar; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rrectbar_chrome.svg" x="-6.67" y="-13.08" visibility="false" cx="77.66" cy="56.96" width="155.33" height="111.93"/>
+   </object>
+   <object class="ButtonWgt" id="BtnWide3.btn" hmiStyle="hmi-name:shiney; hmi-shape:rrectbar; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rrectbar_1.svg" x="0" form="standard" needlePath="images\btn_shiney_rrectbar_2.svg" y="0" dx="1" dy="-1" cx="71.20" cy="26.97" value="0" width="142" height="53" fill="rgb(24,108,171)" downFillColor="rgb(24,108,171)"/>
+    <links>
+     <action class="CloseDialogAction" actionID="1" closeParam="Selected" event="onMouseUp" actionWgt="_PageMgr" pageName="" attribute="onMouseRelease"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnWide3.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-size="20" wrapping="true" cx="53.23" cy="21.63" x="19.76" y="5.97" font-sizepx="27" height="43.05" font-color="rgb(255,255,255)" min-font-size="8" width="106.20" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+    <links>
+     <lang class="MLTextLink" textid="18"/>
+    </links>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label1" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="200.47" cy="21.39" x="102.79" y="14" font-sizepx="24" font-bold="true" height="44" font-color="rgb(255,255,255)" min-font-size="8" width="400" alignment="center" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="72"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt43">
+   <wgtStyle x="74.14" y="148.83" cx="37.42" cy="20.09" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt43.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[1]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt43.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt43.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt43.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt43.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt44">
+   <wgtStyle x="156.24" y="196.13" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt44.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt44.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt44.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt44.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt44.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label25">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="149.84" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="103"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt45">
+   <wgtStyle x="74.14" y="195.13" cx="37.42" cy="20.12" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt45.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[2]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt45.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt45.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt45.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt45.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt46">
+   <wgtStyle x="156.24" y="242.36" cx="111.31" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt46.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt46.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt46.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt46.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt46.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label27">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="196.15" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="73"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt47">
+   <wgtStyle x="74.14" y="244.44" cx="37.42" cy="20.12" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt47.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[3]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt47.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt47.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt47.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt47.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt48">
+   <wgtStyle x="156.24" y="288.60" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt48.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt48.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt48.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt48.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt48.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label29">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="245.45" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="74"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt49">
+   <wgtStyle x="74.14" y="290.77" cx="37.42" cy="20.12" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt49.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[4]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt49.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt49.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt49.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt49.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt50">
+   <wgtStyle x="156.24" y="334.84" cx="111.31" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt50.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt50.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt50.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt50.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt50.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label31">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="291.77" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="75"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt57">
+   <wgtStyle x="74.14" y="106.55" cx="37.19" cy="19.27" width="74.35" height="38.56"/>
+   <object class="ShapeWgt" id="GroupWgt57.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="35.99" cy="19.27" stroke="rgb(0,146,195)" width="74.35" height="38.56" fill="rgb(125,158,192)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt57.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.19" cy="0.50" stroke="rgb(65,65,65)" width="74.35" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt57.line2">
+    <wgtStyle x="0" anchorIdx="1" y="38.56" stroke-width="2" cx="37.19" cy="0.50" stroke="rgb(240,240,240)" width="74.35" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt57.line4">
+    <wgtStyle x="74.35" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.68" stroke="rgb(240,240,240)" width="0" height="38.56" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt57.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.08" stroke="rgb(65,65,65)" width="0" height="38.56" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label22" static="true">
+   <wgtStyle font-size="13" wrapping="true" cx="32.86" cy="14.32" x="79.19" y="110.58" font-sizepx="17" font-bold="true" height="30.24" font-color="rgb(65,65,65)" min-font-size="8" width="65.71" alignment="center" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="118"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt1">
+   <wgtStyle x="156.24" y="106.55" cx="112.21" cy="19.29" width="224.41" height="38.56"/>
+   <object class="ShapeWgt" id="GroupWgt1.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="108.57" cy="19.27" stroke="rgb(0,146,195)" width="224.41" height="38.56" fill="rgb(125,158,192)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="112.24" cy="0.50" stroke="rgb(65,65,65)" width="224.41" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.56" stroke-width="2" cx="112.24" cy="0.50" stroke="rgb(240,240,240)" width="224.41" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line4" static="true">
+    <wgtStyle x="224.41" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.68" stroke="rgb(240,240,240)" width="0" height="38.56"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt1.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.08" stroke="rgb(65,65,65)" width="0" height="38.56"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label23" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="100.65" cy="14.80" x="167.24" y="110.58" font-sizepx="24" font-bold="true" height="30.44" font-color="rgb(65,65,65)" min-font-size="8" width="200.81" alignment="center" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="119"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt2">
+   <wgtStyle x="74.14" y="337.07" cx="37.42" cy="20.12" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt2.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[5]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt2.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt3">
+   <wgtStyle x="156.24" y="381.07" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt3.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt3.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label10">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="338.07" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="77"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt14">
+   <wgtStyle x="74.14" y="384.36" cx="37.42" cy="20.12" width="74.83" height="40.19"/>
+   <object class="ShapeWgt" id="GroupWgt14.rect2">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="36.20" cy="20.12" stroke="rgb(0,146,195)" width="74.83" height="40.19" fill="rgb(220,220,220)" nodeName="rect" forcePaint="136"/>
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[6]-KefeDurum" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="fill">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="#c0c0c0;#55ff00;#ff0000" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+   </object>
+   <object class="LineWgt" id="GroupWgt14.line">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(65,65,65)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt14.line2">
+    <wgtStyle x="0" anchorIdx="1" y="40.19" stroke-width="2" cx="37.42" cy="0.50" stroke="rgb(240,240,240)" width="74.83" height="0" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt14.line4">
+    <wgtStyle x="74.83" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.49" stroke="rgb(240,240,240)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt14.line1">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.85" stroke="rgb(65,65,65)" width="0" height="40.19" forcePaint="1"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label11">
+   <wgtStyle font-size="15" wrapping="true" cx="34.75" cy="18.68" x="76" marker="true" y="384.36" font-sizepx="20" font-bold="true" height="39.43" font-color="rgb(23,30,40)" min-font-size="8" width="75" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="1" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="79"/>
+   </links>
+  </object>
+  <object class="NumericWgt" id="numeric32">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="199.90" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[2]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric33">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="245.94" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[3]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric34">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="338.03" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[5]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric35">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="384.08" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[6]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric454">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="291.99" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[4]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" id="GroupWgt69">
+   <wgtStyle x="156.24" y="149.90" cx="111.29" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt69.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt69.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt69.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt69.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt69.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="numeric16">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="156.24" numberFormat="0" showThousandSeparator="false" y="153.85" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[1]-SetTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" id="GroupWgt4">
+   <wgtStyle x="386.24" y="195.07" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt4.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt4.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt5">
+   <wgtStyle x="386.24" y="242.07" cx="111.31" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt5.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt5.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt6">
+   <wgtStyle x="386.24" y="288.07" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt6.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt6.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt6.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt6.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt6.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt7">
+   <wgtStyle x="386.24" y="334.07" cx="111.31" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt7.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt7.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt7.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt7.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt7.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="GroupWgt" id="GroupWgt8">
+   <wgtStyle x="386.24" y="106.07" cx="112.21" cy="19.29" width="224.41" height="38.56"/>
+   <object class="ShapeWgt" id="GroupWgt8.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="108.57" cy="19.27" stroke="rgb(0,146,195)" width="224.41" height="38.56" fill="rgb(125,158,192)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt8.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="112.24" cy="0.50" stroke="rgb(65,65,65)" width="224.41" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt8.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="38.56" stroke-width="2" cx="112.24" cy="0.50" stroke="rgb(240,240,240)" width="224.41" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt8.line4" static="true">
+    <wgtStyle x="224.41" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="18.68" stroke="rgb(240,240,240)" width="0" height="38.56"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt8.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.08" stroke="rgb(65,65,65)" width="0" height="38.56"/>
+   </object>
+  </object>
+  <object class="LabelWgt" id="label2" static="true">
+   <wgtStyle font-size="18" wrapping="true" cx="100.65" cy="14.80" x="397.24" y="110.07" font-sizepx="24" font-bold="true" height="30.44" font-color="rgb(65,65,65)" min-font-size="8" width="200.81" alignment="center" vert-align="middle" wrap-type="wordWrap" font-family="Roboto" keypad-type="None" max-font-size="64"/>
+   <links>
+    <lang class="MLTextLink" textid="120"/>
+   </links>
+  </object>
+  <object class="GroupWgt" id="GroupWgt9">
+   <wgtStyle x="386.24" y="380.07" cx="111.31" cy="20.15" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt9.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,146,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt9.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt9.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt9.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt9.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="numeric1">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="199.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[2]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric2">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="245.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[3]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric3">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="337.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[5]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric4">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="383.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[6]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="NumericWgt" id="numeric5">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="291.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[4]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupWgt" id="GroupWgt10">
+   <wgtStyle x="386.24" y="149.07" cx="111.29" cy="20.16" width="222.60" height="40.31"/>
+   <object class="ShapeWgt" id="GroupWgt10.rect2" static="true">
+    <wgtStyle x="0" y="0" stroke-width="0" cx="107.71" cy="20.15" stroke="rgb(0,146,195)" width="222.60" height="40.31" fill="rgb(0,190,195)" nodeName="rect"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt10.line" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(65,65,65)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt10.line2" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="40.31" stroke-width="2" cx="111.32" cy="0.50" stroke="rgb(240,240,240)" width="222.60" height="0"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt10.line4" static="true">
+    <wgtStyle x="222.60" anchorIdx="2" y="0" stroke-width="2" cx="0.50" cy="19.53" stroke="rgb(240,240,240)" width="0" height="40.31"/>
+   </object>
+   <object class="LineWgt" id="GroupWgt10.line1" static="true">
+    <wgtStyle x="0" anchorIdx="1" y="0" stroke-width="2" cx="0" cy="18.90" stroke="rgb(65,65,65)" width="0" height="40.31"/>
+   </object>
+  </object>
+  <object class="NumericWgt" id="numeric6">
+   <wgtStyle frameColor="rgb(200,200,200)" form="Numeric" timeSpec="local" font-size="20" cx="99.46" cy="15.19" decimalDigits="1" x="386.24" numberFormat="0" showThousandSeparator="false" y="153.07" font-sizepx="27" height="34.43" min-font-size="8" width="219.53" alignment="center" vert-align="middle" wrap-type="wordWrap" forcePaint="8" usingFormat="" font-family="Roboto" text="999999" value="999999" keypad-type="Alphabet" max-font-size="64"/>
+   <dataLinks>
+    <dataLink class="TagMgrWgt" tagType="string-20(S7string)" sourceType="Tag" tag="Ilac_PLC-Blocks-Ilac1_IstasyonTartimDB-TartimBilgi[1]-AktuelTanim" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="value"/>
+   </dataLinks>
+  </object>
+  <object class="GroupSubscribeWgt" id="KefelerKontrol@$GroupSubscrWgt@$0">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+  </object>
+  <object class="ShapeWgt" id="rect1">
+   <wgtStyle x="0" y="0" stroke-width="10" cx="338.71" cy="250" width="700" height="500" fill="none" nodeName="rect" forcePaint="65"/>
+  </object>
+ </object>
+</wgtPage>

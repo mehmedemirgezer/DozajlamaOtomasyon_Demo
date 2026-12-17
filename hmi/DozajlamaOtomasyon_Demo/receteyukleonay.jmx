@@ -1,0 +1,77 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="DialogWgt" staticFile="opt/receteyukleonay.png" dynPosition="false" titlebar="true" singleInstance="true" staticOptEnable="true" titleName="" px="0" id="ReceteYukleOnay" py="0" dataWndSize="0,70" pageType="modal" blur-background="false" pageName="ReceteYukleOnay" pageSize="350,150" blur-radius="5" usedFonts="Cambria">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" width="350" height="150" v="04.07.00.445"/>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="0" L1="Değişiklikleri yüklemek istiyor musunuz?"/>
+    <MLText id="1" L1="Hayır"/>
+    <MLText id="2" L1="Evet"/>
+   </MLTexts>
+  </object>
+  <object class="LabelWgt" id="label2" static="true">
+   <wgtStyle font-family="Cambria" x="0" vert-align="middle" y="10" wrap-type="wordWrap" font-size="13" min-font-size="8" keypad-type="None" cx="159.43" alignment="center" marker="true" cy="22.41" max-font-size="64" font-sizepx="17" width="344" wrapping="true" height="47.27"/>
+   <links>
+    <lang class="MLTextLink" textid="0">
+     <MLFontFamily L1="Cambria"/>
+    </lang>
+   </links>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnSimple2">
+   <wgtStyle x="184.18" y="70.39" cx="33.33" cy="34.15" width="66.66" height="68.31"/>
+   <links>
+    <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="BtnSimple2.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-12.18" y="-12.59" bdrSize="0.16,0.17,0.16,0.16" visibility="false" bdrEdges="0.12,0.13,0.12,0.13" cx="44.59" cy="45.12" enableCache="true" width="90.46" height="93.47" bdrImageSize="71.00,58.00"/>
+   </object>
+   <object class="ButtonWgt" id="BtnSimple2.btn" hmiStyle="hmi-name:smooth; hmi-shape:rect; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rect_1.svg" x="-1.07" form="standard" pushColor="rgb(128,128,0)" needlePath="images\btn_shiney_rect_2_rev2.svg" y="0" bdrSize="0.11,0.11,0.08,0.09" cx="34.40" cy="35.45" value="0" width="68.24" height="68.31" fill="rgb(50,205,50)" downFillColor="rgb(50,205,50)" bdrImageSize="54.00,44.00"/>
+    <links>
+     <action class="CloseDialogAction" actionID="0" closeParam="Selected" event="onMouseUp" actionWgt="_PageMgr" pageName="" attribute="onMouseRelease"/>
+     <action class="DownLoadRecipeAction" actionID="1" RecipeSet="curSet" event="onMouseClick" actionWgt="_RecipeMgr" RecipeName="" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnSimple2.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Cambria" x="1.83" vert-align="middle" y="0.31" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="30.58" alignment="center" cy="32.23" max-font-size="64" font-sizepx="16" width="61.15" wrapping="true" height="66.08" forcePaint="1"/>
+    <links>
+     <lang class="MLTextLink" textid="2">
+      <MLFontFamily L1="Cambria"/>
+     </lang>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnSimple2.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-type:icon">
+    <wgtStyle x="14.57" y="14.82" cx="16.56" cy="17.73" enableCache="true" width="33.13" height="35.45"/>
+   </object>
+  </object>
+  <object class="GroupWgt" customType="Button" id="BtnSimple1">
+   <wgtStyle x="91.73" y="69.09" cx="34.40" cy="35.45" width="68.80" height="70.91"/>
+   <links>
+    <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+   </links>
+   <object class="ImageWgt" id="BtnSimple1.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+    <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-11.47" y="-11.29" bdrSize="0.16,0.17,0.16,0.16" visibility="false" bdrEdges="0.12,0.13,0.12,0.13" cx="44.59" cy="45.12" enableCache="true" width="90.46" height="93.47" bdrImageSize="71.00,58.00"/>
+   </object>
+   <object class="ButtonWgt" id="BtnSimple1.btn" hmiStyle="hmi-name:smooth; hmi-shape:rect; hmi-type:btn; type:btn">
+    <wgtStyle type="momentary" releasePath="images\btn_shiney_rect_1.svg" x="-0.36" form="standard" pushColor="rgb(128,128,0)" needlePath="images\btn_shiney_rect_2_rev2.svg" y="1.30" bdrSize="0.11,0.11,0.08,0.09" cx="34.40" cy="35.45" value="0" width="68.24" height="68.31" fill="rgb(255,0,0)" downFillColor="rgb(255,0,0)" bdrImageSize="54.00,44.00"/>
+    <links>
+     <action class="CloseDialogAction" actionID="0" closeParam="Selected" event="onMouseClick" actionWgt="_PageMgr" pageName="" attribute="onMouseClick"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="BtnSimple1.lbl" hmiStyle="hmi-type:wgtlabel">
+    <wgtStyle font-family="Cambria" x="2.55" vert-align="middle" y="1.61" wrap-type="wordWrap" font-size="12" min-font-size="8" keypad-type="None" cx="30.58" alignment="center" cy="32.23" max-font-size="64" font-sizepx="16" width="61.15" wrapping="true" height="66.08" forcePaint="1"/>
+    <links>
+     <lang class="MLTextLink" textid="1">
+      <MLFontFamily L1="Cambria"/>
+     </lang>
+    </links>
+   </object>
+   <object class="ImageWgt" id="BtnSimple1.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-type:icon">
+    <wgtStyle x="15.29" y="16.12" cx="16.56" cy="17.73" enableCache="true" width="33.13" height="35.45"/>
+   </object>
+  </object>
+ </object>
+</wgtPage>

@@ -1,0 +1,10 @@
+<fonts>
+ <font embed="true" name="Roboto-Bold.ttf" removable="false" size="170064" langIds="1" fontname="Roboto"/>
+ <font embed="true" name="Roboto-Regular.ttf" removable="false" size="170984" langIds="1" fontname="Roboto"/>
+ <font name="cambriaz.ttf" removable="false" size="856672" langIds="1" fontname="Cambria"/>
+ <font name="cambriab.ttf" removable="false" size="841440" langIds="1" fontname="Cambria"/>
+ <font name="tahoma.ttf" removable="false" size="939280" langIds="1" fontname="Tahoma"/>
+ <font name="calibrib.ttf" removable="false" size="1613668" langIds="1" fontname="Calibri"/>
+ <font embed="true" name="Roboto-Medium.ttf" removable="false" size="171320" langIds="1" fontname="Roboto Medium"/>
+ <font embed="true" name="Roboto-Light.ttf" removable="false" size="169680" langIds="1" fontname="Roboto Light"/>
+</fonts>

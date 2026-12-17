@@ -1,0 +1,58 @@
+// ============================================================================
+//  FB_TeraziSimulasyon - PLCSIM ile test için sanal terazi
+//  Silo besleme çıkışlarına göre ağırlığı artırır, kapak açıkken boşaltır.
+//  Gerçek sahada kullanılmaz (DB_Sistem.SimulasyonAktif = FALSE).
+// ============================================================================
+
+FUNCTION_BLOCK "FB_TeraziSimulasyon"
+TITLE = 'Sanal terazi (simülasyon)'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT
+      SiloHizli : Array[1..6] of Bool;
+      SiloYavas : Array[1..6] of Bool;
+      BosaltmaKapagi : Bool;
+      HizliAkisKgSn : Real := 4.0;     // Hızlı beslemede akış [kg/s]
+      YavasAkisKgSn : Real := 0.5;     // Yavaş beslemede akış [kg/s]
+      BosaltmaKgSn : Real := 20.0;
+   END_VAR
+
+   VAR_OUTPUT
+      TeraziKg : Real;
+      KapakKapali : Bool;
+   END_VAR
+
+   VAR
+      sonCagri : LReal;
+      dt : Real;
+      akis : Real;
+      i : Int;
+   END_VAR
+
+BEGIN
+   // İki çağrı arasındaki süre [s]
+   #dt := LREAL_TO_REAL(RUNTIME(#sonCagri));
+   IF (#dt <= 0.0) OR (#dt > 1.0) THEN
+      #dt := 0.0;   // İlk çağrı veya STOP->RUN geçişi
+   END_IF;
+
+   #akis := 0.0;
+   FOR #i := 1 TO 6 DO
+      IF #SiloHizli[#i] THEN
+         #akis := #akis + #HizliAkisKgSn;
+      ELSIF #SiloYavas[#i] THEN
+         #akis := #akis + #YavasAkisKgSn;
+      END_IF;
+   END_FOR;
+
+   IF #BosaltmaKapagi THEN
+      #akis := #akis - #BosaltmaKgSn;
+   END_IF;
+
+   #TeraziKg := #TeraziKg + #akis * #dt;
+   IF #TeraziKg < 0.0 THEN
+      #TeraziKg := 0.0;
+   END_IF;
+
+   #KapakKapali := NOT #BosaltmaKapagi;
+END_FUNCTION_BLOCK

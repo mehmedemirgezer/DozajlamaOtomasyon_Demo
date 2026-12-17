@@ -1,0 +1,238 @@
+<wgtPage projectType="HMI Project" rev="1">
+ <object class="PageWgt" staticFile="opt/alarm gecmis.png" templateFile="template.jmx" staticOptEnable="true" id="Alarm Gecmis" dataWndSize="0,70" pageName="Alarm Gecmis" pageSize="1280,800" usedFonts="Roboto">
+  <wgtStyle x="0" y="0" fitToSize="1" ver="040700445" width="1280" height="800" v="04.07.00.445"/>
+  <links>
+   <action class="WriteTagAction" actionID="0" TagValue="3" event="onActivate" actionWgt="_TagMgr" attribute="onActivate">
+    <dataLinks>
+     <dataLink class="TagMgrWgt" tagType="short" sourceType="Tag" tag="HaksanBeyazPlc-Tags-00_Default tag table-GiyotinEkranSayfaNo" dataSource="_TagMgr" tagIndex="-1" widgetType="Project" readWrite="R" attribute="tagSrc"/>
+    </dataLinks>
+   </action>
+  </links>
+  <object class="PageMLTextMgrWgt" mlFileName="" id="_PageMLTextMgrWgt" mgrType="Page">
+   <wgtStyle x="0" y="0" width="0" height="0"/>
+   <langs defLangId="L1" curLangId="L1" useDefTxt="true">
+    <lang langId="L1" name="Lang1" removable="false" writingsystem="Any" keypads="" langCode="en-US" defaultFont="Roboto"/>
+   </langs>
+   <MLTexts>
+    <MLText id="1" L1="Alarm Geçmişi"/>
+    <MLText id="5" L1="10 dk"/>
+    <MLText id="6" L1="Tarihten :"/>
+    <MLText id="7" L1="Name"/>
+    <MLText id="8" L1="Tarih"/>
+    <MLText id="9" L1="Açıklama"/>
+    <MLText id="10" L1="30 dk"/>
+    <MLText id="11" L1="1 saat"/>
+    <MLText id="12" L1="Zaman :"/>
+    <MLText id="13" L1="5 dk"/>
+    <MLText id="14" L1="Olay"/>
+    <MLText id="15" L1="2 saat"/>
+    <MLText id="17" L1="4 saat"/>
+    <MLText id="20" L1="8 saat"/>
+    <MLText id="21" L1="12 saat"/>
+    <MLText id="22" L1="1 Gün"/>
+    <MLText id="23" L1="2 Gün"/>
+    <MLText id="24" L1="5 Gün"/>
+    <MLText id="25" L1="1 Hafta"/>
+    <MLText id="26" L1="2 Hafta"/>
+    <MLText id="27" L1="4 Hafta"/>
+    <MLText id="28" L1="Hepsi"/>
+    <MLText id="29" L1="Value"/>
+    <MLText id="30" L1="State"/>
+    <MLText id="31" L1="1 dk"/>
+    <MLText id="32" L1="Yenile"/>
+    <MLText id="33" L1="Tarihe :"/>
+    <MLText id="34" L1="Alarm Id"/>
+   </MLTexts>
+  </object>
+  <object class="GroupWgt" customType="Alarms List" id="AlrmHstry">
+   <wgtStyle x="197.68" y="160.51" cx="541.15" cy="297.50" width="1082.32" height="595"/>
+   <object class="LabelWgt" id="AlrmHstry.lbl" static="true">
+    <wgtStyle font-family="Roboto" x="365.20" vert-align="top" y="0" wrap-type="wordWrap" font-size="25" min-font-size="8" keypad-type="None" cx="103.08" alignment="center" cy="12.45" max-font-size="64" font-sizepx="33" width="271.29" wrapping="true" height="39.98" font-color="rgb(40,40,40)"/>
+    <links>
+     <lang class="MLTextLink" textid="1"/>
+    </links>
+   </object>
+   <object class="LabelWgt" id="AlrmHstry.frmtmlbl" static="true">
+    <wgtStyle font-family="Roboto" x="11.34" vert-align="top" y="56.82" wrap-type="wordWrap" font-size="25" min-font-size="8" keypad-type="None" cx="45.99" cy="16.86" max-font-size="64" font-sizepx="33" width="92.02" wrapping="true" height="33.66" font-color="rgb(40,40,40)"/>
+    <links>
+     <lang class="MLTextLink" textid="6"/>
+    </links>
+   </object>
+   <object class="NumericWgt" id="AlrmHstry.frmtmdt">
+    <wgtStyle form="date-time" min="0" timeSpec="local" font-size="22" step="1" cx="183.24" cy="24.58" x="117.51" numberFormat="0" showThousandSeparator="false" y="56.82" font-sizepx="29" height="35.76" font-color="rgb(40,40,40)" min-font-size="8" width="301.96" max="4096" vert-align="top" wrap-type="wordWrap" forcePaint="8" usingFormat="MM/DD/YY - hh:mm:ss" font-family="Roboto" text="-1" value="-1" keypad-type="None" max-font-size="64"/>
+    <dataLinks>
+     <dataLink sourceType="Widget" tag="min" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="TableWgt" id="AlrmHstry.tbl">
+    <wgtStyle font-family="Roboto" x="0" y="142.53" datafont-sizepx="13" scroll_type="1" filterCol="3" cx="50.53" filterCol1="3" cy="13.44" scrollHeight="25" font-sizepx="13" width="1042.68" showHeader="true" height="452.48" defaultSortCol="3" forcePaint="8"/>
+    <dataLinks>
+     <dataLink sourceType="Data" tag="eventCount" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="rowCount"/>
+     <dataLink sourceType="Data" tag="alFGColor" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="fgColor">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+     <dataLink sourceType="Data" tag="alBGColor" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="bgColor">
+      <xForms>
+       <xForm class="ColorPaletteCustomXForm" ColorPaletteCustom="" name="ColorPaletteCustom"/>
+      </xForms>
+     </dataLink>
+    </dataLinks>
+    <table cols="7" rows="0">
+     <colInfo>
+      <col type="0" sizeToFit="false" name="Name" visibility="false" stringList="" width="90">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="7"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alName" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="0" sizeToFit="false" name="State" visibility="false" stringList="" width="148">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="30"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alState" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="0" sizeToFit="false" name="Value" visibility="false" stringList="" width="90">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="29"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alValue" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="4" numberformat="MM/DD/YYYY - hh:mm:ss AP" sizeToFit="false" name="Tarih" visibility="true" stringList="" width="155">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="8"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alDateTime" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="0" sizeToFit="false" name="Açıklama" visibility="true" stringList="" width="1300">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="9"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alDescription" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="0" sizeToFit="false" name="Olay" visibility="true" stringList="" width="95">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="14"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alEventType" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+      <col type="0" sizeToFit="false" name="Alarm Id" visibility="false" stringList="" width="80">
+       <links>
+        <lang class="MLTableColLink:tableCol:" textid="34"/>
+       </links>
+       <dataLinks>
+        <dataLink sourceType="Data" tag="alAlarmID" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+       </dataLinks>
+      </col>
+     </colInfo>
+    </table>
+   </object>
+   <object class="LabelWgt" id="AlrmHstry.durlbl">
+    <wgtStyle font-family="Roboto" x="412.37" vert-align="middle" y="79.97" wrap-type="wordWrap" font-size="25" min-font-size="8" keypad-type="None" cx="42.98" alignment="center" cy="18.89" max-font-size="64" font-sizepx="33" width="134.46" height="35.76" forcePaint="65" font-color="rgb(40,40,40)"/>
+    <links>
+     <lang class="MLTextLink" textid="12"/>
+    </links>
+   </object>
+   <object class="ComboBoxWgt" id="AlrmHstry.durcmbo">
+    <wgtStyle font-size="25" list="1 dk,5 dk,10 dk,30 dk,1 saat,2 saat,4 saat,8 saat,12 saat,1 Gün,2 Gün,5 Gün,1 Hafta,2 Hafta,4 Hafta,Hepsi" cx="88.77" dropdownBorderColor="rgb(0,0,0)" cy="41.13" x="553.91" y="67.36" imageList=",,,,,,,,,,,,,,," dropdownButtonWidth="30" dropdownButtonImageWidth="10" listData="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,0" font-sizepx="33" height="63.15" min-font-size="8" width="342.07" continous="true" vert-align="top" wrap-type="wordWrap" dropdownButtonImageHeight="10" forcePaint="8" font-family="Roboto" text="" keypad-type="None" index="1" max-font-size="64"/>
+    <dataLinks>
+     <dataLink sourceType="Widget" tag="PageDuration" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R/W" attribute="data"/>
+    </dataLinks>
+    <links>
+     <lang class="MLComboBoxLink:list:">
+      <MLFontFamily L1="Roboto"/>
+      <textid idx="0" val="31"/>
+      <textid idx="1" val="13"/>
+      <textid idx="2" val="5"/>
+      <textid idx="3" val="10"/>
+      <textid idx="4" val="11"/>
+      <textid idx="5" val="15"/>
+      <textid idx="6" val="17"/>
+      <textid idx="7" val="20"/>
+      <textid idx="8" val="21"/>
+      <textid idx="9" val="22"/>
+      <textid idx="10" val="23"/>
+      <textid idx="11" val="24"/>
+      <textid idx="12" val="25"/>
+      <textid idx="13" val="26"/>
+      <textid idx="14" val="27"/>
+      <textid idx="15" val="28"/>
+     </lang>
+    </links>
+   </object>
+   <object class="GroupWgt" id="AlrmHstry.evntwgt">
+    <wgtStyle x="860.58" y="471.39" width="169.86" height="67.36" forcePaint="1"/>
+    <object class="EventBufferWgt" xmlFileWgt="alrmhstry.xmlfle" dateFormat="dd/MM/yy - hh:mm:ss" BlockDuration="86400" timeSpec="local" StartTime="0" id="AlrmHstry.evntwgt.evntbfrwgt" EventBuffer="AlarmBuffer1" StopTime="0" NumSamples="512" PageDuration="300">
+     <wgtStyle x="0" y="0" width="75.49" height="67.36" forcePaint="9"/>
+     <dataLinks>
+      <dataLink sourceType="Data" dataSource="AlrmHstry.evntwgt.idalevntwgt" readWrite="R" attribute="ReadSource"/>
+     </dataLinks>
+    </object>
+    <object class="IdalEventsWgt" id="AlrmHstry.evntwgt.idalevntwgt">
+     <wgtStyle x="94.37" y="0" width="75.49" height="67.36" forcePaint="1"/>
+    </object>
+   </object>
+   <object class="XMLFileWgt" id="AlrmHstry.xmlFle" fileName="config/eventlistinfo.xml">
+    <wgtStyle x="766.22" y="469.27" width="75.49" height="67.36" forcePaint="1"/>
+   </object>
+   <object class="GroupWgt" customType="Button" id="AlrmHstry.rfrshbtn">
+    <wgtStyle x="903.04" y="21.06" cx="61.32" cy="54.71" width="179.28" height="111.56"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ImageWgt" id="AlrmHstry.rfrshbtn.frmImg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+     <wgtStyle imagePath="images/frame_rect_chrome.svg" x="44.81" y="21.06" bdrSize="0.17,0.14,0.16,0.16" visibility="false" bdrEdges="0.14,0.13,0.12,0.13" cx="98.48" cy="95.58" width="122.67" height="109.42" fill="rgb(127,127,127)" bdrImageSize="52.00,50.00"/>
+    </object>
+    <object class="ButtonWgt" id="AlrmHstry.rfrshbtn.btn" hmiStyle="hmi-name:shiney; hmi-shape:rect; hmi-type:btn; type:btn">
+     <wgtStyle type="momentary" releasePath="images\btn_kbdwht_long_1_rev1.svg" x="0" form="standard" needlePath="images\btn_kbdwht_long_2_rev1.svg" y="48.41" bdrSize="0.11,0.11,0.08,0.09" cx="126.51" cy="56.70" value="0" width="150.98" height="63.15" fill="rgb(255,255,255)" downFillColor="rgb(255,255,255)" bdrImageSize="38.00,37.00"/>
+     <links>
+      <action class="RefreshEventAction" actionID="1" wgtName="AlrmHstry.evntwgt.evntbfrwgt" event="onMouseUp" actionWgt="_WgtMgr" attribute="onMouseRelease"/>
+     </links>
+    </object>
+    <object class="LabelWgt" id="AlrmHstry.rfrshbtn.lbl" hmiStyle="hmi-type:wgtlabel">
+     <wgtStyle font-family="Roboto" x="30.67" vert-align="middle" y="58.93" wrap-type="wordWrap" font-size="25" min-font-size="8" keypad-type="None" cx="91.41" alignment="center" cy="23.91" max-font-size="64" font-sizepx="33" width="94.37" wrapping="true" height="25.25" forcePaint="1"/>
+     <links>
+      <lang class="MLTextLink" textid="32"/>
+     </links>
+    </object>
+    <object class="ImageWgt" id="AlrmHstry.rfrshbtn.icoImg" static="true" hmiStyle="hmi-name:solid; hmi-shape:rect; hmi-type:icon">
+     <wgtStyle x="132.10" y="0" cx="31.52" cy="22.05" width="47.17" height="35.76"/>
+    </object>
+   </object>
+   <object class="NumericWgt" id="AlrmHstry.totmdt">
+    <wgtStyle form="date-time" min="0" timeSpec="local" font-size="22" step="1" cx="183.24" cy="24.58" x="117.51" numberFormat="0" showThousandSeparator="false" y="105.23" font-sizepx="29" height="35.76" font-color="rgb(40,40,40)" min-font-size="8" width="301.96" max="4096" vert-align="top" wrap-type="wordWrap" forcePaint="9" usingFormat="MM/DD/YY - hh:mm:ss" font-family="Roboto" text="-1" value="-1" keypad-type="None" max-font-size="64"/>
+    <dataLinks>
+     <dataLink sourceType="Widget" tag="max" dataSource="AlrmHstry.evntwgt.evntbfrwgt" readWrite="R" attribute="value"/>
+    </dataLinks>
+   </object>
+   <object class="LabelWgt" id="AlrmHstry.totmlbl" static="true">
+    <wgtStyle font-family="Roboto" x="11.34" vert-align="top" y="107.32" wrap-type="wordWrap" font-size="25" min-font-size="8" keypad-type="None" cx="45.99" cy="16.86" max-font-size="64" font-sizepx="33" width="92.02" wrapping="true" height="33.66" font-color="rgb(40,40,40)"/>
+    <links>
+     <lang class="MLTextLink" textid="33"/>
+    </links>
+   </object>
+   <object class="GroupWgt" customType="Button" id="AlrmHstry.fwdbtn">
+    <wgtStyle x="905.38" y="631.34" cx="55.43" cy="14.35" width="0" height="0"/>
+    <links>
+     <attr attrName="bdrImage" alias="ButtonWgt.bdrImage;ImageWgt1.bdrImage"/>
+    </links>
+    <object class="ImageWgt" id="AlrmHstry.fwdbtn.frmimg" static="true" hmiStyle="hmi-name:chrome; hmi-shape:rect; hmi-type:bkgd">
+     <wgtStyle imagePath="images/frame_rect_chrome.svg" x="-26.92" y="-12.44" bdrSize="0.17,0.14,0.16,0.16" visibility="false" bdrEdges="0.14,0.13,0.12,0.13" cx="66.12" cy="43.46" width="82.36" height="49.75" fill="rgb(127,127,127)" bdrImageSize="52.00,50.00"/>
+    </object>
+   </object>
+  </object>
+ </object>
+</wgtPage>

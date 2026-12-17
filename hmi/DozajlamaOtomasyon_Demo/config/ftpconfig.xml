@@ -1,0 +1,13 @@
+<ftpInfo>
+ <serverInfo>
+  <id>ftpServer1</id>
+  <serverip>192.168.0.250</serverip>
+  <serverport>21</serverport>
+  <serverName></serverName>
+  <requireauth>false</requireauth>
+  <user></user>
+  <password></password>
+  <encrypt></encrypt>
+  <verbose>1</verbose>
+ </serverInfo>
+</ftpInfo>

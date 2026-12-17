@@ -1,0 +1,65 @@
+// ============================================================================
+//  FB_Motor - Genel motor kontrol bloğu
+//  Otomatik / manuel çalışma, geri bildirim (kontaktör) denetimi, arıza mandalı
+// ============================================================================
+
+FUNCTION_BLOCK "FB_Motor"
+TITLE = 'Motor kontrol'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT
+      OtoMod : Bool;            // TRUE = otomatik, FALSE = manuel
+      OtoCalis : Bool;          // Otomatik modda çalışma isteği
+      ManCalis : Bool;          // Manuel modda çalışma isteği
+      GeriBildirim : Bool;      // Kontaktör yardımcı kontağı
+      TermikOK : Bool := TRUE;  // Termik / motor koruma sağlam
+      AcilStopOK : Bool := TRUE;
+      Reset : Bool;
+      GeriBildirimSure : Time := T#3S;
+   END_VAR
+
+   VAR_OUTPUT
+      Cikis : Bool;             // Kontaktör bobini
+      Calisiyor : Bool;
+      Ariza : Bool;
+      ArizaKodu : Int;          // 1 = termik, 2 = geri bildirim yok, 3 = acil stop
+   END_VAR
+
+   VAR
+      tonGeriBildirim : TON_TIME;
+      arizaMandal : Bool;
+   END_VAR
+
+BEGIN
+   // --- Arıza tespiti -------------------------------------------------------
+   IF NOT #AcilStopOK THEN
+      #arizaMandal := TRUE;
+      #ArizaKodu := 3;
+   ELSIF NOT #TermikOK THEN
+      #arizaMandal := TRUE;
+      #ArizaKodu := 1;
+   END_IF;
+
+   #tonGeriBildirim(IN := #Cikis AND NOT #GeriBildirim,
+                    PT := #GeriBildirimSure);
+   IF #tonGeriBildirim.Q THEN
+      #arizaMandal := TRUE;
+      #ArizaKodu := 2;
+   END_IF;
+
+   // --- Reset ----------------------------------------------------------------
+   IF #Reset AND #TermikOK AND #AcilStopOK THEN
+      #arizaMandal := FALSE;
+      #ArizaKodu := 0;
+   END_IF;
+
+   // --- Çıkış ----------------------------------------------------------------
+   IF #OtoMod THEN
+      #Cikis := #OtoCalis AND NOT #arizaMandal;
+   ELSE
+      #Cikis := #ManCalis AND NOT #arizaMandal;
+   END_IF;
+
+   #Calisiyor := #Cikis AND #GeriBildirim;
+   #Ariza := #arizaMandal;
+END_FUNCTION_BLOCK

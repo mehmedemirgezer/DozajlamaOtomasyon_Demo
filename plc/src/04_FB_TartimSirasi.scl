@@ -1,0 +1,200 @@
+// ============================================================================
+//  FB_TartimSirasi - Reçeteye göre harman (batch) tartım sıralayıcısı
+//
+//  Akış:
+//    HAZIR -> TERAZI BOŞ MU? -> KALEM 1..N DOZAJ -> BOŞALTMA -> sonraki harman
+//
+//  Her kalem için FB_DozajKalem çağrılır (multi-instance).
+// ============================================================================
+
+FUNCTION_BLOCK "FB_TartimSirasi"
+TITLE = 'Harman tartım sıralayıcısı'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_INPUT
+      Basla : Bool;                 // Operatör START (yükselen kenar)
+      Durdur : Bool;                // Operatör STOP (mevcut kalem bitince durur)
+      AcilStop : Bool;              // Anında durdurur
+      AlarmReset : Bool;
+      Recete : "typeRecete";
+      TeraziKg : Real;
+      KapakKapali : Bool;           // Boşaltma kapağı kapalı sensörü
+      Param : "typeDozajParam";
+   END_VAR
+
+   VAR_OUTPUT
+      SiloHizli : Array[1..6] of Bool;
+      SiloYavas : Array[1..6] of Bool;
+      BosaltmaKapagi : Bool;
+      Calisiyor : Bool;
+      Hata : Bool;
+      HataKodu : Int;               // Bkz. docs/alarm-listesi.md
+      AktifKalem : Int := 1;
+      AktifHarman : Int := 1;
+      Adim : Int;
+      SonKalemNetKg : Array[1..6] of Real;
+   END_VAR
+
+   VAR
+      instDozaj : "FB_DozajKalem";
+      rtBasla : R_TRIG;
+      rtReset : R_TRIG;
+      tonBosaltma : TON_TIME;
+      tonKapak : TON_TIME;
+      dozajBasla : Bool;
+      durdurIstegi : Bool;
+      siloNo : Int;
+      i : Int;
+   END_VAR
+
+   VAR CONSTANT
+      ADIM_HAZIR : Int := 0;
+      ADIM_KONTROL : Int := 10;
+      ADIM_KALEM_BASLAT : Int := 20;
+      ADIM_DOZAJ : Int := 30;
+      ADIM_KALEM_SONU : Int := 40;
+      ADIM_BOSALTMA : Int := 50;
+      ADIM_KAPAK_KAPAT : Int := 55;
+      ADIM_HARMAN_SONU : Int := 60;
+      ADIM_HATA : Int := 90;
+
+      HATA_RECETE_GECERSIZ : Int := 1;
+      HATA_TERAZI_DOLU : Int := 2;
+      HATA_TOLERANS : Int := 3;
+      HATA_ZAMAN_ASIMI : Int := 4;
+      HATA_KAPAK : Int := 5;
+      HATA_ACIL_STOP : Int := 9;
+   END_VAR
+
+BEGIN
+   #rtBasla(CLK := #Basla);
+   #rtReset(CLK := #AlarmReset);
+
+   IF #Durdur THEN
+      #durdurIstegi := TRUE;
+   END_IF;
+
+   // --- Acil stop her adımda geçerlidir ------------------------------------
+   IF #AcilStop AND #Adim <> #ADIM_HATA THEN
+      #HataKodu := #HATA_ACIL_STOP;
+      #Adim := #ADIM_HATA;
+   END_IF;
+
+   CASE #Adim OF
+      #ADIM_HAZIR:
+         #dozajBasla := FALSE;
+         IF #rtBasla.Q THEN
+            #durdurIstegi := FALSE;
+            #AktifHarman := 1;
+            #AktifKalem := 1;
+            #Adim := #ADIM_KONTROL;
+         END_IF;
+
+      #ADIM_KONTROL:
+         // Reçete ve terazi kontrolü
+         IF (#Recete.KalemSayisi < 1) OR (#Recete.KalemSayisi > 6) OR (#Recete.HarmanSayisi < 1) THEN
+            #HataKodu := #HATA_RECETE_GECERSIZ;
+            #Adim := #ADIM_HATA;
+         ELSIF #TeraziKg > #Param.BosEsikKg THEN
+            #HataKodu := #HATA_TERAZI_DOLU;
+            #Adim := #ADIM_HATA;
+         ELSE
+            #AktifKalem := 1;
+            FOR #i := 1 TO 6 DO
+               #SonKalemNetKg[#i] := 0.0;
+            END_FOR;
+            #Adim := #ADIM_KALEM_BASLAT;
+         END_IF;
+
+      #ADIM_KALEM_BASLAT:
+         #siloNo := #Recete.Kalemler[#AktifKalem].SiloNo;
+         IF (#siloNo < 1) OR (#siloNo > 6) THEN
+            #HataKodu := #HATA_RECETE_GECERSIZ;
+            #Adim := #ADIM_HATA;
+         ELSE
+            #dozajBasla := TRUE;
+            #Adim := #ADIM_DOZAJ;
+         END_IF;
+
+      #ADIM_DOZAJ:
+         IF #instDozaj.ZamanAsimi THEN
+            #HataKodu := #HATA_ZAMAN_ASIMI;
+            #Adim := #ADIM_HATA;
+         ELSIF #instDozaj.ToleransDisi THEN
+            #SonKalemNetKg[#AktifKalem] := #instDozaj.NetKg;
+            #HataKodu := #HATA_TOLERANS;
+            #Adim := #ADIM_HATA;
+         ELSIF #instDozaj.Bitti THEN
+            #SonKalemNetKg[#AktifKalem] := #instDozaj.NetKg;
+            #dozajBasla := FALSE;
+            #Adim := #ADIM_KALEM_SONU;
+         END_IF;
+
+      #ADIM_KALEM_SONU:
+         IF #AktifKalem < #Recete.KalemSayisi THEN
+            #AktifKalem := #AktifKalem + 1;
+            #Adim := #ADIM_KALEM_BASLAT;
+         ELSE
+            #Adim := #ADIM_BOSALTMA;
+         END_IF;
+
+      #ADIM_BOSALTMA:
+         // Terazi boşalana kadar kapak açık, boş göründükten sonra süre kadar bekle
+         IF #tonBosaltma.Q THEN
+            #Adim := #ADIM_KAPAK_KAPAT;
+         END_IF;
+
+      #ADIM_KAPAK_KAPAT:
+         IF #KapakKapali THEN
+            #Adim := #ADIM_HARMAN_SONU;
+         ELSIF #tonKapak.Q THEN
+            #HataKodu := #HATA_KAPAK;
+            #Adim := #ADIM_HATA;
+         END_IF;
+
+      #ADIM_HARMAN_SONU:
+         IF (#AktifHarman < #Recete.HarmanSayisi) AND NOT #durdurIstegi THEN
+            #AktifHarman := #AktifHarman + 1;
+            #Adim := #ADIM_KONTROL;
+         ELSE
+            #Adim := #ADIM_HAZIR;
+         END_IF;
+
+      #ADIM_HATA:
+         #dozajBasla := FALSE;
+         IF #rtReset.Q AND NOT #AcilStop THEN
+            #HataKodu := 0;
+            #Adim := #ADIM_HAZIR;
+         END_IF;
+
+      ELSE
+         #Adim := #ADIM_HAZIR;
+   END_CASE;
+
+   // --- Tek kalem dozajlama (multi-instance) --------------------------------
+   #instDozaj(Basla := #dozajBasla,
+              Iptal := #Adim = #ADIM_HATA,
+              HedefKg := #Recete.Kalemler[#AktifKalem].HedefKg,
+              ToleransKg := #Recete.Kalemler[#AktifKalem].ToleransKg,
+              TeraziKg := #TeraziKg,
+              Param := #Param);
+
+   // --- Zamanlayıcılar ---------------------------------------------------------
+   #tonBosaltma(IN := (#Adim = #ADIM_BOSALTMA) AND (#TeraziKg <= #Param.BosEsikKg),
+                PT := #Param.BosaltmaSure);
+   #tonKapak(IN := #Adim = #ADIM_KAPAK_KAPAT, PT := T#10S);
+
+   // --- Çıkışlar ----------------------------------------------------------------
+   FOR #i := 1 TO 6 DO
+      #SiloHizli[#i] := FALSE;
+      #SiloYavas[#i] := FALSE;
+   END_FOR;
+   IF (#Adim = #ADIM_DOZAJ) AND (#siloNo >= 1) AND (#siloNo <= 6) THEN
+      #SiloHizli[#siloNo] := #instDozaj.HizliBesleme;
+      #SiloYavas[#siloNo] := #instDozaj.YavasBesleme;
+   END_IF;
+
+   #BosaltmaKapagi := #Adim = #ADIM_BOSALTMA;
+   #Calisiyor := (#Adim > #ADIM_HAZIR) AND (#Adim < #ADIM_HATA);
+   #Hata := #Adim = #ADIM_HATA;
+END_FUNCTION_BLOCK

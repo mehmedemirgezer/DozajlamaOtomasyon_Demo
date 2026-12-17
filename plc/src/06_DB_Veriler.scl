@@ -1,0 +1,87 @@
+// ============================================================================
+//  Global veri blokları: reçeteler, sistem / HMI sinyalleri, instance DB'ler
+// ============================================================================
+
+DATA_BLOCK "DB_Receteler"
+TITLE = 'Reçete listesi (HMI üzerinden düzenlenir)'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR
+      Liste : Array[1..10] of "typeRecete";
+      Aktif : "typeRecete";        // Üretimde kullanılan reçete
+   END_VAR
+BEGIN
+   // --- Örnek reçete 1 ---
+   Liste[1].Ad := 'ORNEK-A';
+   Liste[1].KalemSayisi := 3;
+   Liste[1].HarmanSayisi := 2;
+   Liste[1].Kalemler[1].SiloNo := 1;
+   Liste[1].Kalemler[1].HedefKg := 25.0;
+   Liste[1].Kalemler[1].ToleransKg := 0.5;
+   Liste[1].Kalemler[2].SiloNo := 3;
+   Liste[1].Kalemler[2].HedefKg := 12.5;
+   Liste[1].Kalemler[2].ToleransKg := 0.3;
+   Liste[1].Kalemler[3].SiloNo := 5;
+   Liste[1].Kalemler[3].HedefKg := 4.0;
+   Liste[1].Kalemler[3].ToleransKg := 0.2;
+   // --- Örnek reçete 2 ---
+   Liste[2].Ad := 'ORNEK-B';
+   Liste[2].KalemSayisi := 2;
+   Liste[2].HarmanSayisi := 1;
+   Liste[2].Kalemler[1].SiloNo := 2;
+   Liste[2].Kalemler[1].HedefKg := 40.0;
+   Liste[2].Kalemler[1].ToleransKg := 0.8;
+   Liste[2].Kalemler[2].SiloNo := 6;
+   Liste[2].Kalemler[2].HedefKg := 8.0;
+   Liste[2].Kalemler[2].ToleransKg := 0.2;
+END_DATA_BLOCK
+
+DATA_BLOCK "DB_Sistem"
+TITLE = 'HMI ile haberleşen sistem sinyalleri'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR
+      Hmi : Struct
+         Basla : Bool;
+         Durdur : Bool;
+         AlarmReset : Bool;
+         ReceteYukle : Bool;
+         SeciliRecete : Int := 1;
+      END_STRUCT;
+      Durum : Struct
+         Calisiyor : Bool;
+         Hata : Bool;
+         HataKodu : Int;
+         Adim : Int;
+         AktifKalem : Int;
+         AktifHarman : Int;
+         TeraziKg : Real;
+         SonKalemNetKg : Array[1..6] of Real;
+      END_STRUCT;
+      Param : "typeDozajParam";
+      SimulasyonAktif : Bool := TRUE;   // Sahada FALSE yapın
+      TeraziMaxKg : Real := 100.0;      // Analog giriş ölçek üst sınırı
+   END_VAR
+BEGIN
+END_DATA_BLOCK
+
+DATA_BLOCK "iDB_TartimSirasi"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+"FB_TartimSirasi"
+BEGIN
+END_DATA_BLOCK
+
+DATA_BLOCK "iDB_TeraziSimulasyon"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+"FB_TeraziSimulasyon"
+BEGIN
+END_DATA_BLOCK
+
+DATA_BLOCK "iDB_KaristiriciMotor"
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+"FB_Motor"
+BEGIN
+END_DATA_BLOCK

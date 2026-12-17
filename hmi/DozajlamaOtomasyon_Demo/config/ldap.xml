@@ -1,0 +1,34 @@
+<ldapConfig>
+ <enable>false</enable>
+ <cachingOfUsersEnabled>false</cachingOfUsersEnabled>
+ <userCacheSize>5</userCacheSize>
+ <includeLocalUsersEnabled>true</includeLocalUsersEnabled>
+ <preferLocalUserOverOnline>true</preferLocalUserOverOnline>
+ <enterConfigModeOnNoConnection>false</enterConfigModeOnNoConnection>
+ <LDAPStatusTag></LDAPStatusTag>
+ <serverSettings>
+  <hostName></hostName>
+  <port>389</port>
+  <baseDN></baseDN>
+  <serverType>
+   <name>Active Directory</name>
+   <rootDomain>namingContexts</rootDomain>
+   <user>
+    <dnPrefix>cn</dnPrefix>
+    <objectClass>user</objectClass>
+    <password>unicodePwd</password>
+    <searchFilter>(%_AMPERSAND_%(objectClass=user)(|(cn=%_USERNAME_%)(sAMAccountName=%_USERNAME_%)(userPrincipalName=%_USERPRINCIPALNAME_%)))</searchFilter>
+   </user>
+   <group>
+    <name>name</name>
+    <objectClass>group</objectClass>
+    <searchFilter>(member:1.2.840.113556.1.4.1941:= cn=%_USERNAME_%,%_BASEDN_%)</searchFilter>
+   </group>
+  </serverType>
+ </serverSettings>
+ <sslSettings>
+  <enable>false</enable>
+  <serverCACert></serverCACert>
+  <serverCert></serverCert>
+ </sslSettings>
+</ldapConfig>

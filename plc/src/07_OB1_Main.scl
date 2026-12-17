@@ -1,0 +1,94 @@
+// ============================================================================
+//  OB1 - Ana çevrim
+//  G/Ç adresleri örnektir; bkz. docs/io-listesi.md
+// ============================================================================
+
+ORGANIZATION_BLOCK "Main"
+TITLE = 'Main Program Sweep (Cycle)'
+{ S7_Optimized_Access := 'TRUE' }
+VERSION : 0.1
+   VAR_TEMP
+      acilStop : Bool;
+      teraziKg : Real;
+      kapakKapali : Bool;
+      seciliRecete : Int;
+      alarmReset : Bool;
+   END_VAR
+
+BEGIN
+   // --- Girişler ----------------------------------------------------------------
+   #acilStop := NOT %I0.0;                // Acil stop kontağı NC
+   #alarmReset := "DB_Sistem".Hmi.AlarmReset OR %I0.3;
+
+   // --- Reçete yükleme (HMI) ----------------------------------------------------
+   #seciliRecete := "DB_Sistem".Hmi.SeciliRecete;
+   IF "DB_Sistem".Hmi.ReceteYukle AND NOT "DB_Sistem".Durum.Calisiyor
+      AND (#seciliRecete >= 1) AND (#seciliRecete <= 10) THEN
+      "DB_Receteler".Aktif := "DB_Receteler".Liste[#seciliRecete];
+   END_IF;
+   "DB_Sistem".Hmi.ReceteYukle := FALSE;
+
+   // --- Terazi değeri: simülasyon veya analog giriş -------------------------------
+   IF "DB_Sistem".SimulasyonAktif THEN
+      "iDB_TeraziSimulasyon"(SiloHizli := "iDB_TartimSirasi".SiloHizli,
+                             SiloYavas := "iDB_TartimSirasi".SiloYavas,
+                             BosaltmaKapagi := "iDB_TartimSirasi".BosaltmaKapagi);
+      #teraziKg := "iDB_TeraziSimulasyon".TeraziKg;
+      #kapakKapali := "iDB_TeraziSimulasyon".KapakKapali;
+   ELSE
+      #teraziKg := SCALE_X(MIN := 0.0,
+                           VALUE := NORM_X(MIN := 0, VALUE := %IW64, MAX := 27648),
+                           MAX := "DB_Sistem".TeraziMaxKg);
+      #kapakKapali := %I0.4;
+   END_IF;
+   "DB_Sistem".Durum.TeraziKg := #teraziKg;
+
+   // --- Tartım sıralayıcısı -------------------------------------------------------
+   "iDB_TartimSirasi"(Basla := "DB_Sistem".Hmi.Basla OR %I0.1,
+                      Durdur := "DB_Sistem".Hmi.Durdur OR %I0.2,
+                      AcilStop := #acilStop,
+                      AlarmReset := #alarmReset,
+                      Recete := "DB_Receteler".Aktif,
+                      TeraziKg := #teraziKg,
+                      KapakKapali := #kapakKapali,
+                      Param := "DB_Sistem".Param);
+
+   // HMI butonları darbe olarak kullanılır
+   "DB_Sistem".Hmi.Basla := FALSE;
+   "DB_Sistem".Hmi.Durdur := FALSE;
+   "DB_Sistem".Hmi.AlarmReset := FALSE;
+
+   // --- Karıştırıcı motoru: sistem çalışırken döner --------------------------------
+   "iDB_KaristiriciMotor"(OtoMod := TRUE,
+                          OtoCalis := "iDB_TartimSirasi".Calisiyor,
+                          GeriBildirim := %I0.5 OR "DB_Sistem".SimulasyonAktif,
+                          TermikOK := %I0.6 OR "DB_Sistem".SimulasyonAktif,
+                          AcilStopOK := NOT #acilStop,
+                          Reset := #alarmReset);
+
+   // --- Durum (HMI) -----------------------------------------------------------------
+   "DB_Sistem".Durum.Calisiyor := "iDB_TartimSirasi".Calisiyor;
+   "DB_Sistem".Durum.Hata := "iDB_TartimSirasi".Hata OR "iDB_KaristiriciMotor".Ariza;
+   "DB_Sistem".Durum.HataKodu := "iDB_TartimSirasi".HataKodu;
+   "DB_Sistem".Durum.Adim := "iDB_TartimSirasi".Adim;
+   "DB_Sistem".Durum.AktifKalem := "iDB_TartimSirasi".AktifKalem;
+   "DB_Sistem".Durum.AktifHarman := "iDB_TartimSirasi".AktifHarman;
+   "DB_Sistem".Durum.SonKalemNetKg := "iDB_TartimSirasi".SonKalemNetKg;
+
+   // --- Çıkışlar ----------------------------------------------------------------------
+   %Q0.0 := "iDB_TartimSirasi".SiloHizli[1];
+   %Q0.1 := "iDB_TartimSirasi".SiloHizli[2];
+   %Q0.2 := "iDB_TartimSirasi".SiloHizli[3];
+   %Q0.3 := "iDB_TartimSirasi".SiloHizli[4];
+   %Q0.4 := "iDB_TartimSirasi".SiloHizli[5];
+   %Q0.5 := "iDB_TartimSirasi".SiloHizli[6];
+   %Q1.0 := "iDB_TartimSirasi".SiloYavas[1];
+   %Q1.1 := "iDB_TartimSirasi".SiloYavas[2];
+   %Q1.2 := "iDB_TartimSirasi".SiloYavas[3];
+   %Q1.3 := "iDB_TartimSirasi".SiloYavas[4];
+   %Q1.4 := "iDB_TartimSirasi".SiloYavas[5];
+   %Q1.5 := "iDB_TartimSirasi".SiloYavas[6];
+   %Q0.6 := "iDB_TartimSirasi".BosaltmaKapagi;
+   %Q0.7 := "iDB_KaristiriciMotor".Cikis;
+   %Q1.6 := "DB_Sistem".Durum.Hata;              // Alarm lambası
+END_ORGANIZATION_BLOCK
